@@ -1,0 +1,20 @@
+.chips { display: flex; flex-wrap: wrap; gap: 16px; }
+
+.chip,
+.tag {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-full);
+}
+.chip { justify-content: center; min-height: 40px; padding: 8px 16px; color: var(--text); font-size: var(--fs-small); text-align: center; }
+.tag { padding: 4px 12px; color: var(--text-soft); font-size: var(--fs-caption); font-weight: 600; letter-spacing: var(--ls-caps); }
+
+.tab { flex-shrink: 0; height: 44px; padding: 0 24px; background: none; border: 1px solid var(--line-strong); border-radius: var(--radius-full); cursor: pointer; transition: var(--transition); }
+.tab:hover { color: var(--text); border-color: var(--text-soft); }
+.tab[aria-pressed='true'] { background: var(--line); border-color: var(--accent); color: var(--accent); }
+
+.icon-tile { display: grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; background: var(--line); border-radius: var(--radius-control); }
+.icon-tile img { filter: grayscale(1) brightness(1.15); }
+
+.counter { display: grid; place-items: center; flex-shrink: 0; width: 32px; height: 32px; background: var(--line); border-radius: 50%; color: var(--accent); font-size: var(--fs-small); }
