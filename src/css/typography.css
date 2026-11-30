@@ -11,12 +11,11 @@
 .eyebrow {
   margin-bottom: 24px;
   color: var(--accent-alt);
-  font-size: var(--fs-small);
+  font-size: var(--fs-caption);
   line-height: var(--lh-snug);
-  letter-spacing: var(--ls-caps);
+  letter-spacing: 0.5px;
   text-transform: uppercase;
 }
-.eyebrow::before { content: '— '; }
 
 .accent { color: var(--accent); }
 .muted { color: var(--text-soft); }

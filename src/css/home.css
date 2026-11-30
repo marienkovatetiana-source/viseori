@@ -87,6 +87,7 @@
 .process__step { position: relative; display: flex; gap: 16px; padding-bottom: 24px; }
 .process__step:not(:last-child)::before { content: ''; position: absolute; left: 16px; top: 32px; bottom: 0; width: 1px; background: var(--line); }
 .process__num { position: relative; z-index: 1; }
+.process__step:nth-child(n + 5) .process__num { color: var(--accent-alt); }
 .process h3 { color: var(--text); font-size: var(--fs-body); font-weight: 400; }
 .process__step p { font-size: var(--fs-small); }
 @media (min-width: 1024px) {
@@ -101,6 +102,10 @@
 .team__grid { display: grid; gap: 32px; }
 .team__text { display: grid; gap: 16px; align-content: start; }
 .team .eyebrow { margin: 0; }
+@media (max-width: 767px) {
+  .team__arrow { display: none; }
+  .team__button { padding-inline: 12px; }
+}
 .team__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; margin: 8px 0; padding: 0; list-style: none; }
 .team__photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .team__photos li { position: relative; overflow: hidden; border: 1px solid transparent; border-radius: var(--radius-card); aspect-ratio: 144 / 167; transition: var(--transition); }

@@ -21,7 +21,7 @@
 .button--primary:hover::before, .button--primary:focus-visible::before { width: 24px; opacity: 1; }
 
 .button--secondary { background: transparent; border-color: var(--line-strong); color: var(--text); }
-.button--secondary:hover { border-color: var(--accent); color: var(--accent-alt); }
+.button--secondary:hover { border-color: var(--accent); color: var(--accent); }
 
 .button:focus-visible { outline: 2px solid transparent; box-shadow: 0 0 0 2px var(--bg), 0 0 0 6px var(--accent); }
 .button--secondary:focus-visible { border-color: var(--accent); }
