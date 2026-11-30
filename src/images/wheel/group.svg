@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="740" height="733" viewBox="0 0 740 733" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="group">
+<mask id="stroke0_0_538" fill="white">
+<path d="M740 366.5C740 568.912 574.345 733 370 733C165.655 733 0 568.912 0 366.5C0 164.088 165.655 0 370 0C574.345 0 740 164.088 740 366.5Z"/>
+</mask>
+<ellipse id="pulse-ring-2" cx="370" cy="366.5" rx="370" ry="366.5" stroke-width="2" stroke="#77F7FC" stroke-opacity="0.2" mask="url(#stroke0_0_538)"/>
+</g>
+</svg>
