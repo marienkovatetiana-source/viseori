@@ -1,0 +1,39 @@
+.footer { padding-block: 48px 24px; background: var(--surface); border-top: 1px solid var(--line); font-size: var(--fs-small); }
+.footer .logo img { width: 120px; }
+.footer__about { margin-top: 8px; color: var(--text-soft); }
+.footer__title { margin-bottom: 16px; color: var(--text); font-size: var(--fs-body); }
+.footer__list { display: grid; gap: 12px; line-height: var(--lh-snug); color: var(--text-soft); }
+.footer a, .footer button { transition: var(--transition); }
+.footer li a:hover, .footer__legal a:hover, .footer__legal button:hover { color: var(--accent); }
+.footer__icons a:hover { border-color: var(--accent); }
+.footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 24px; padding-top: 16px; color: var(--text-soft); }
+.footer__legal { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.footer__legal button { padding: 0; background: none; border: 0; color: inherit; cursor: pointer; }
+
+@media (max-width: 767px) {
+  .footer__wide { display: none; }
+  .footer__grid { display: grid; gap: 24px; }
+
+  .footer__nav { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .footer__nav li { order: 3; }
+  .footer__nav li:nth-child(1) { order: 0; }
+  .footer__nav li:nth-child(3) { order: 1; }
+  .footer__nav li:nth-child(2) { order: 2; }
+  .footer__nav a { display: flex; align-items: center; height: 52px; padding-inline: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); color: var(--text); font-size: var(--fs-caption); font-weight: 600; letter-spacing: var(--ls-caps); }
+
+  .footer__icons { display: flex; justify-content: space-between; }
+  .footer__icons a { display: grid; place-items: center; width: 48px; height: 48px; background: var(--line); border: 1px solid var(--line); border-radius: 50%; }
+}
+
+@media (min-width: 768px) {
+  .footer { padding-block: 64px 32px; }
+  .footer__narrow { display: none; }
+  .footer__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .footer .logo img { width: 148px; }
+  .footer__about { margin-top: 16px; font-size: var(--fs-body); }
+  .footer__socials { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+  .footer__bottom { margin-top: 48px; padding-top: 24px; }
+}
+@media (min-width: 1024px) {
+  .footer__grid { grid-template-columns: 1.7fr repeat(3, 1fr); }
+}

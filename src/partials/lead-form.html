@@ -1,0 +1,53 @@
+<form class="card lead__form" action="/ru/thank-you.html" method="post" novalidate data-lead-form>
+  <div>
+    <h3 class="h3">Оставьте заявку</h3>
+    <p>Ответим в течение 2 часов в рабочее время и предложим решение бесплатно.</p>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-name">Имя <span class="field__required">*</span></label>
+    <input class="field__control" id="lead-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" aria-required="true" aria-describedby="lead-name-error">
+    <p class="field__error" id="lead-name-error"></p>
+  </div>
+
+  <p class="lead__hint" id="lead-contact-hint">Укажите телефон или email — как вам удобнее <span class="field__required">*</span></p>
+
+  <div class="field">
+    <label class="field__label" for="lead-phone">Телефон</label>
+    <input class="field__control" id="lead-phone" name="phone" type="tel" autocomplete="tel" data-phone aria-describedby="lead-contact-hint lead-phone-error">
+    <p class="field__error" id="lead-phone-error"></p>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-email">Email</label>
+    <input class="field__control" id="lead-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" aria-describedby="lead-contact-hint lead-email-error">
+    <p class="field__error" id="lead-email-error"></p>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-service">Интересует услуга</label>
+    <select class="field__control" id="lead-service" name="service">
+      <option value="">Выберите услугу</option>
+      <option value="strategy">Digital-стратегия</option>
+      <option value="development">Разработка сайтов</option>
+      <option value="seo">SEO-продвижение</option>
+      <option value="google">Реклама в Google</option>
+      <option value="meta">Реклама в Meta</option>
+      <option value="smm">SMM</option>
+      <option value="amazon">Продвижение на Amazon</option>
+      <option value="start">Пакет Start</option>
+      <option value="business">Пакет Business</option>
+      <option value="pro">Пакет Pro</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-message">Сообщение</label>
+    <textarea class="field__control" id="lead-message" name="message" placeholder="Коротко опишите задачу"></textarea>
+  </div>
+
+  <div class="lead__actions">
+    <button class="button button--primary" type="submit">Отправить запрос</button>
+    <p>Нажимая кнопку, вы соглашаетесь с <a href="/ru/privacy.html">Политикой конфиденциальности</a></p>
+  </div>
+</form>
