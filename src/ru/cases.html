@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    {{> head}}
+  </head>
+  <body>
+    {{> header}}
+
+    <main id="main" class="cases">
+      <section class="cases-top">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Кейсы</p>
+              <h1 class="h1">Кейсы: сайты, SEO и реклама в цифрах</h1>
+            </div>
+            <p>Проекты с измеримым эффектом: рост конверсии, заявок и выручки. Каждый кейс — задача, решение и цифры до/после.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Категории кейсов">
+            <button class="tab" type="button" data-filter="all" aria-pressed="true">Все</button>
+            <button class="tab" type="button" data-filter="sites" aria-pressed="false">Сайты</button>
+            <button class="tab" type="button" data-filter="seo" aria-pressed="false">SEO</button>
+            <button class="tab" type="button" data-filter="google" aria-pressed="false">Google Ads</button>
+            <button class="tab" type="button" data-filter="meta" aria-pressed="false">Meta Ads и SMM</button>
+            <button class="tab" type="button" data-filter="amazon" aria-pressed="false">Amazon</button>
+          </div>
+          <ul class="cases__grid" data-cases>
+            <li class="case" data-category="sites">
+              <img class="case__preview" src="/images/cases/fashion.webp" alt="" width="800" height="512" loading="lazy">
+              <p class="case__tag tag">E-commerce</p>
+              <div class="case__body">
+                <h2 class="h3">FashionStore Pro</h2>
+                <p>Редизайн и разработка интернет-магазина одежды. Конверсия выросла на 340%.</p>
+                <p class="case__metrics"><span>+340% конверсия</span><span>2,1 с загрузка</span></p>
+                <a class="case__link" href="/ru/case.html">Смотреть кейс →</a>
+              </div>
+            </li>
+            <li class="case" data-category="google">
+              <img class="case__preview" src="/images/cases/domus.webp" alt="" width="800" height="512" loading="lazy">
+              <p class="case__tag tag">Google Ads</p>
+              <div class="case__body">
+                <h2 class="h3">Domus Estate</h2>
+                <p>Реклама в Google для агентства недвижимости: заявок втрое больше за 4 месяца.</p>
+                <p class="case__metrics"><span>×3 заявок</span><span>−64% цена лида</span></p>
+                <a class="case__link" href="/ru/case.html">Смотреть кейс →</a>
+              </div>
+            </li>
+            <li class="case" data-category="seo">
+              <img class="case__preview" src="/images/cases/techcorp.webp" alt="" width="800" height="512" loading="lazy">
+              <p class="case__tag tag">SEO</p>
+              <div class="case__body">
+                <h2 class="h3">TechCorp</h2>
+                <p>SEO-продвижение B2B SaaS-компании: новая структура сайта и контент.</p>
+                <p class="case__metrics"><span>+210% трафик</span><span>Топ-3 по 40 запросам</span></p>
+                <a class="case__link" href="/ru/case.html">Смотреть кейс →</a>
+              </div>
+            </li>
+            <li class="case" data-category="seo">
+              <div class="case__preview case__preview--empty"></div>
+              <p class="case__tag tag">SEO</p>
+              <div class="case__body">
+                <h2 class="h3">MedLine Clinic</h2>
+                <p>SEO-структура и целевые страницы под услуги клиники. Рост органики за полгода.</p>
+                <p class="case__metrics"><span>×3,2 заявок</span><span>−38% цена лида</span></p>
+                <a class="case__link" href="/ru/case.html">Смотреть кейс →</a>
+              </div>
+            </li>
+            <li class="case" data-category="meta">
+              <div class="case__preview case__preview--empty"></div>
+              <p class="case__tag tag">SMM</p>
+              <div class="case__body">
+                <h2 class="h3">Lumina Beauty</h2>
+                <p>SMM и реклама в Instagram для сети салонов красоты: запись онлайн выросла вдвое.</p>
+                <p class="case__metrics"><span>×2 записей</span><span>+18 тыс. подписчиков</span></p>
+                <a class="case__link" href="/ru/case.html">Смотреть кейс →</a>
+              </div>
+            </li>
+            <li class="case" data-category="sites">
+              <div class="case__preview case__preview--empty"></div>
+              <p class="case__tag tag">E-commerce</p>
+              <div class="case__body">
+                <h2 class="h3">NordShop</h2>
+                <p>Каталог, карточки и оформление заказа для интернет-магазина электроники.</p>
+                <p class="case__metrics"><span>+62% конверсия</span><span>+28% чек</span></p>
+                <a class="case__link" href="/ru/case.html">Смотреть кейс →</a>
+              </div>
+            </li>
+          </ul>
+          <p class="cases__empty" role="status" hidden>В этой категории кейсы скоро появятся.</p>
+          <button class="button button--secondary cases__more" type="button" hidden>Показать ещё</button>
+        </div>
+      </section>
+
+      {{> lead-section}}
+    </main>
+
+    {{> footer}}
+  </body>
+</html>
