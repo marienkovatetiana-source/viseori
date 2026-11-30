@@ -13,15 +13,34 @@ export function initHeader() {
     services.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
   };
+  const lang = document.querySelector('.lang');
+  const langToggle = lang.querySelector('.lang__toggle');
+  const langList = lang.querySelector('.lang__list');
+  const setLang = (open) => {
+    langList.hidden = !open;
+    langToggle.setAttribute('aria-expanded', String(open));
+    if (open && !desktop.matches) langList.scrollIntoView({ block: 'nearest' });
+  };
+
   const isMenuOpen = () => root.classList.contains('menu-open');
   const setMenu = (open) => {
     root.classList.toggle('menu-open', open);
     burger.setAttribute('aria-expanded', String(open));
     background().forEach((el) => { el.inert = open; });
-    if (!open) setServices(false);
+    if (!open) {
+      setServices(false);
+      setLang(false);
+    }
   };
 
   burger.addEventListener('click', () => setMenu(!isMenuOpen()));
+  langToggle.addEventListener('click', () => setLang(langList.hidden));
+  lang.addEventListener('focusout', (event) => {
+    if (event.relatedTarget && !lang.contains(event.relatedTarget)) setLang(false);
+  });
+  document.addEventListener('click', (event) => {
+    if (!lang.contains(event.target)) setLang(false);
+  });
   toggle.addEventListener('click', () => setServices(!services.classList.contains('is-open')));
 
   link.addEventListener('click', (event) => {
@@ -48,7 +67,10 @@ export function initHeader() {
 
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
-    if (services.classList.contains('is-open')) {
+    if (!langList.hidden) {
+      setLang(false);
+      langToggle.focus();
+    } else if (services.classList.contains('is-open')) {
       setServices(false);
       toggle.focus();
     } else if (isMenuOpen()) {
