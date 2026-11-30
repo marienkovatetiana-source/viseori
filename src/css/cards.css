@@ -17,7 +17,7 @@
 /* statistics */
 .stat { display: grid; gap: 4px; align-content: start; }
 .stat__value { color: var(--text); font: 700 var(--fs-h3)/var(--lh-tight) var(--font-heading); letter-spacing: var(--ls-tight); white-space: nowrap; }
-.stat__unit { color: var(--accent-alt); font-size: 0.65em; letter-spacing: var(--ls-tight); }
+.stat__unit { color: var(--text-soft); font-size: 0.65em; letter-spacing: var(--ls-tight); }
 .stat__label { color: var(--text-soft); font-size: var(--fs-small); line-height: var(--lh-snug); }
 /* review */
 .review__quote { flex: 1; margin: 0; color: var(--text); font-size: var(--fs-title); }
