@@ -50,6 +50,10 @@
 }
 
 @media (min-width: 1024px) {
+  .hero__lead:lang(en) {
+    max-width: 500px;
+  }
+
   .hero {
     padding-block: 64px;
   }
