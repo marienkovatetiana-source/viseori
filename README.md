@@ -1,9 +1,9 @@
 # VISEORI
 
-Multi-page website for a digital agency (Russian version). Vite, Handlebars partials,
+Multi-page website for a digital agency in English and Russian. Vite, Handlebars partials,
 plain CSS with custom properties and vanilla JavaScript.
 
-**Live site:** https://viseori.vercel.app/ru/
+**Live site:** https://viseori.vercel.app/en/ · [Russian version](https://viseori.vercel.app/ru/)
 
 Some of the content is demo material, replaced to comply with NDA.
 
@@ -13,7 +13,7 @@ Some of the content is demo material, replaced to comply with NDA.
 
 ```bash
 npm install
-npm run dev      # http://localhost:5180/ru/
+npm run dev      # http://localhost:5180/en/ and /ru/
 npm run build    # static site in dist/
 npm run lint     # ESLint
 npm run format   # Prettier
@@ -21,12 +21,13 @@ npm run format   # Prettier
 
 ## Structure
 
-- `src/ru/` — pages, `src/404.html` — error page
+- `src/en/`, `src/ru/` — pages; `src/404.html` — default error page
 - `src/partials/` — shared blocks: head, header, footer, contact block, cookie banner
+- `src/i18n/` — texts of the shared blocks for each language
 - `src/css/` — design tokens (`tokens.css`), components and page styles
 - `src/js/` — menu, filters, accordions, scroll animation
-- `src/seo.json` — title and description of every page
-- `src/cases.json` — content of the case cards and case pages (`src/ru/case-*.html`)
+- `src/seo.json`, `src/seo.en.json` — title and description of every page
+- `src/cases.json` — case cards and case pages (`case-*.html`); `src/cases.en.json` — their English texts
 
 ## Before publishing
 

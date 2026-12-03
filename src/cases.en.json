@@ -1,0 +1,471 @@
+{
+  "transport-site": {
+    "name": "Transport company, Antwerp",
+    "tag": "Development · NDA",
+    "category": "Web development · Antwerp",
+    "title": "A transport company website built for freight inquiries",
+    "seoTitle": "Case Study: Transport Company Website — VISEORI",
+    "description": "We built a website for a transport company to attract clients and bring in freight inquiries.",
+    "lead": "We built a website for a transport company to attract clients and bring in freight inquiries.",
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Hidden under NDA"
+      },
+      {
+        "label": "Industry",
+        "value": "Freight transport"
+      },
+      {
+        "label": "City",
+        "value": "Antwerp"
+      },
+      {
+        "label": "Service",
+        "value": "Web development"
+      },
+      {
+        "label": "Development time",
+        "value": "28 days"
+      }
+    ],
+    "results": [
+      {
+        "value": "10 → 24",
+        "label": "inquiries per month, before → after"
+      },
+      {
+        "value": "4.2 → 1.6 s",
+        "label": "load time (LCP)"
+      },
+      {
+        "value": "28 days",
+        "label": "development time"
+      }
+    ],
+    "story": [
+      {
+        "heading": "Challenge",
+        "text": "The company needed a website to present its transport services, attract business clients and receive requests for full and part load freight across Europe."
+      },
+      {
+        "heading": "What we did",
+        "text": "We planned the site structure around the company’s lines of work, designed the pages and adapted them to different devices. We added a freight cost request form and a multilingual interface, set up web analytics and completed basic SEO."
+      },
+      {
+        "heading": "Result",
+        "text": "Pages now load faster. Clients can review the shipping terms on their own and request a quote directly on the website. Evaluation period: 3 months after launch."
+      }
+    ],
+    "cover": {
+      "alt": "Cab of a white truck with a lit headlight on a wet road"
+    },
+    "figure": {
+      "value": "+140%",
+      "label": "inquiries per month"
+    },
+    "hero": {
+      "alt": "Cab of a white truck with a lit headlight on a wet road"
+    }
+  },
+  "ads-windows": {
+    "name": "Windows and glazing, Kyiv",
+    "tag": "Google Ads · NDA",
+    "category": "Google Ads · Kyiv",
+    "title": "Google Ads for a window installation company",
+    "seoTitle": "Case Study: Google Ads for Window Installation — VISEORI",
+    "description": "We increased the number of window installation leads and lowered the cost of acquiring clients.",
+    "lead": "We increased the number of window installation leads and lowered the cost of acquiring clients.",
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Hidden under NDA"
+      },
+      {
+        "label": "Industry",
+        "value": "Windows and glazing"
+      },
+      {
+        "label": "City",
+        "value": "Kyiv"
+      },
+      {
+        "label": "Service",
+        "value": "Google Ads"
+      },
+      {
+        "label": "Optimization period",
+        "value": "3 months"
+      }
+    ],
+    "results": [
+      {
+        "value": "38 → 70",
+        "label": "leads per month, before → after"
+      },
+      {
+        "value": "−42%",
+        "label": "cost per lead"
+      },
+      {
+        "value": "3 months",
+        "label": "optimization period"
+      }
+    ],
+    "story": [
+      {
+        "heading": "Challenge",
+        "text": "A company that makes and installs windows was getting an unstable number of leads from Google Ads. Ad spend kept growing while the number of inquiries barely changed."
+      },
+      {
+        "heading": "What we did",
+        "text": "We audited the ad account and split the campaigns by service. We reviewed search terms, expanded the negative keyword list and adjusted geographic targeting. We set up conversion tracking, tested ads and reallocated the budget."
+      },
+      {
+        "heading": "Result",
+        "text": "Inquiries grew on a comparable ad budget. The company gained control over its acquisition cost and could plan ad spend around the leads it received."
+      }
+    ],
+    "cover": {
+      "alt": "An installer’s gloved hands checking a window with a spirit level"
+    },
+    "figure": {
+      "value": "−42%",
+      "label": "cost per lead"
+    }
+  },
+  "seo-dental": {
+    "name": "Dental clinic, Kyiv",
+    "tag": "SEO · NDA",
+    "category": "SEO · Kyiv",
+    "title": "SEO for a dental clinic",
+    "seoTitle": "Case Study: SEO for a Dental Clinic — VISEORI",
+    "description": "We grew the dental clinic’s website traffic and the number of patient inquiries from organic search.",
+    "lead": "We grew the dental clinic’s website traffic and the number of patient inquiries from organic search.",
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Hidden under NDA"
+      },
+      {
+        "label": "Industry",
+        "value": "Dentistry"
+      },
+      {
+        "label": "City",
+        "value": "Kyiv"
+      },
+      {
+        "label": "Service",
+        "value": "SEO"
+      },
+      {
+        "label": "Duration",
+        "value": "6 months"
+      }
+    ],
+    "results": [
+      {
+        "value": "820 → 1,870",
+        "label": "search visitors per month"
+      },
+      {
+        "value": "18 → 45",
+        "label": "search inquiries per month"
+      },
+      {
+        "value": "24 → 86",
+        "label": "keywords in the top 10"
+      }
+    ],
+    "story": [
+      {
+        "heading": "Challenge",
+        "text": "Most new patients came from paid ads and referrals. The website ranked low for dental service searches and brought in few inquiries."
+      },
+      {
+        "heading": "What we did",
+        "text": "We ran a technical audit and built a keyword set for each treatment area. We optimized service pages, prepared information materials for patients, set up internal linking and started working on the backlink profile."
+      },
+      {
+        "heading": "Result",
+        "text": "The clinic’s pages moved up in search results for dental services. Traffic grew, and organic search became an additional source of new patient inquiries."
+      }
+    ],
+    "cover": {
+      "alt": "A dental mirror and instruments on a metal tray"
+    },
+    "figure": {
+      "value": "+150%",
+      "label": "search inquiries"
+    }
+  },
+  "smm-beauty": {
+    "name": "Beauty salon, Antwerp",
+    "tag": "Meta Ads and SMM · NDA",
+    "category": "Meta Ads and SMM · Antwerp",
+    "title": "Meta Ads and SMM for a beauty salon",
+    "seoTitle": "Case Study: Meta Ads and SMM for a Beauty Salon — VISEORI",
+    "description": "We increased salon bookings through ads on Instagram and Facebook.",
+    "lead": "We increased salon bookings through ads on Instagram and Facebook.",
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Hidden under NDA"
+      },
+      {
+        "label": "Industry",
+        "value": "Beauty salon"
+      },
+      {
+        "label": "City",
+        "value": "Antwerp"
+      },
+      {
+        "label": "Service",
+        "value": "Meta Ads, SMM"
+      },
+      {
+        "label": "Duration",
+        "value": "4 months"
+      }
+    ],
+    "results": [
+      {
+        "value": "42 → 82",
+        "label": "bookings from Meta per month"
+      },
+      {
+        "value": "−38%",
+        "label": "cost per booking"
+      },
+      {
+        "value": "1,250 → 2,025",
+        "label": "Instagram followers"
+      }
+    ],
+    "story": [
+      {
+        "heading": "Challenge",
+        "text": "The salon needed to fill its specialists’ schedules and attract clients from nearby neighborhoods. Running social media and ads in-house did not bring regular bookings."
+      },
+      {
+        "heading": "What we did",
+        "text": "We developed a social media strategy, refreshed the Instagram profile and put together a content plan. We prepared ad creatives, launched locally targeted campaigns, tested offers for different audiences and set up retargeting of profile visitors."
+      },
+      {
+        "heading": "Result",
+        "text": "Bookings through social media went up. Client acquisition cost fell, and the Instagram audience grew with people living in the salon’s service area."
+      }
+    ],
+    "cover": {
+      "alt": "A stylist’s hands holding scissors during a haircut"
+    },
+    "figure": {
+      "value": "+95%",
+      "label": "bookings from Meta"
+    }
+  },
+  "amazon-seller": {
+    "name": "Home goods brand, Berlin",
+    "tag": "Amazon · NDA",
+    "category": "Amazon · Berlin",
+    "title": "Amazon marketing for a home goods brand",
+    "seoTitle": "Case Study: Amazon Marketing — VISEORI",
+    "description": "We grew Amazon sales by optimizing ads and product listings.",
+    "lead": "We grew Amazon sales by optimizing ads and product listings.",
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Hidden under NDA"
+      },
+      {
+        "label": "Industry",
+        "value": "Home goods"
+      },
+      {
+        "label": "City",
+        "value": "Berlin"
+      },
+      {
+        "label": "Service",
+        "value": "Amazon marketing"
+      },
+      {
+        "label": "Duration",
+        "value": "4 months"
+      }
+    ],
+    "results": [
+      {
+        "value": "+76%",
+        "label": "sales revenue"
+      },
+      {
+        "value": "36% → 23%",
+        "label": "ACoS"
+      },
+      {
+        "value": "8.4% → 12.6%",
+        "label": "listing conversion rate"
+      }
+    ],
+    "story": [
+      {
+        "heading": "Challenge",
+        "text": "The brand sold home goods on the German Amazon marketplace. High ad costs and low listing conversion limited sales growth and profitability."
+      },
+      {
+        "heading": "What we did",
+        "text": "We analyzed competitors and the performance of the running campaigns. We updated product titles, descriptions and images to match buyer searches. We restructured Amazon PPC, adjusted bids and allocated the budget based on sales data."
+      },
+      {
+        "heading": "Result",
+        "text": "Sales volume grew, and the share of ad spend in ad revenue went down. Listings started to bring more orders from a comparable number of visits."
+      }
+    ],
+    "cover": {
+      "alt": "Hands sealing a cardboard parcel with tape in a warehouse"
+    },
+    "figure": {
+      "value": "+76%",
+      "label": "sales revenue"
+    }
+  },
+  "seo-heating": {
+    "name": "Heating store, Dnipro",
+    "tag": "E-commerce SEO · NDA",
+    "category": "E-commerce SEO · Dnipro",
+    "title": "SEO for a heating equipment online store",
+    "seoTitle": "Case Study: SEO for a Heating Store — VISEORI",
+    "description": "We grew search traffic and Google orders for an online store selling heating equipment.",
+    "lead": "We grew search traffic and Google orders for an online store selling heating equipment.",
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Hidden under NDA"
+      },
+      {
+        "label": "Industry",
+        "value": "Heating equipment"
+      },
+      {
+        "label": "City",
+        "value": "Dnipro"
+      },
+      {
+        "label": "Service",
+        "value": "E-commerce SEO"
+      },
+      {
+        "label": "Duration",
+        "value": "8 months"
+      }
+    ],
+    "results": [
+      {
+        "value": "3,200 → 8,450",
+        "label": "search visitors per month"
+      },
+      {
+        "value": "46 → 130",
+        "label": "search orders per month"
+      },
+      {
+        "value": "112 → 438",
+        "label": "keywords in the top 10"
+      }
+    ],
+    "story": [
+      {
+        "heading": "Challenge",
+        "text": "The online store got most of its orders from paid ads. Catalog pages ranked low in search despite a wide range of equipment and parts."
+      },
+      {
+        "heading": "What we did",
+        "text": "We ran a technical audit and fixed indexing errors and duplicate pages. We reorganized the catalog around search demand and optimized categories and product pages. We prepared landing page content, set up internal linking and started link building."
+      },
+      {
+        "heading": "Result",
+        "text": "Product categories began to appear in Google results more often. Organic visitors and orders went up, and the store became less dependent on paid ads."
+      }
+    ],
+    "cover": {
+      "alt": "Gloved hands connecting a radiator with an adjustable wrench"
+    },
+    "figure": {
+      "value": "+183%",
+      "label": "orders from search"
+    }
+  },
+  "local-seo-salon": {
+    "name": "Beauty salon, Kyiv",
+    "tag": "Local SEO · NDA",
+    "category": "Local SEO · Kyiv",
+    "title": "Local SEO for a beauty salon in Kyiv",
+    "seoTitle": "Case Study: SEO for a Beauty Salon in Kyiv — VISEORI",
+    "description": "We raised the salon’s visibility in Google Maps and increased local inquiries.",
+    "lead": "We raised the salon’s visibility in Google Maps and increased local inquiries.",
+    "facts": [
+      {
+        "label": "Client",
+        "value": "Hidden under NDA"
+      },
+      {
+        "label": "Industry",
+        "value": "Beauty salon"
+      },
+      {
+        "label": "City",
+        "value": "Kyiv"
+      },
+      {
+        "label": "Service",
+        "value": "Local SEO"
+      },
+      {
+        "label": "Duration",
+        "value": "5 months"
+      }
+    ],
+    "results": [
+      {
+        "value": "32 → 58",
+        "label": "call button taps"
+      },
+      {
+        "value": "64 → 133",
+        "label": "direction requests per month"
+      },
+      {
+        "value": "4.3 → 4.8",
+        "label": "Google rating"
+      },
+      {
+        "value": "28 → 96",
+        "label": "number of reviews"
+      }
+    ],
+    "story": [
+      {
+        "heading": "Challenge",
+        "text": "The salon rarely showed up in searches for services in its neighborhood. Its Google profile had incomplete information and few client reviews."
+      },
+      {
+        "heading": "What we did",
+        "text": "We updated the Google Business Profile, refined categories and added service information. We uploaded salon photos, checked contact details in online directories, optimized the website for local searches and set up review collection from visitors."
+      },
+      {
+        "heading": "Result",
+        "text": "The salon started appearing in local search results more often. Calls and direction requests increased, and new reviews helped raise the profile rating."
+      }
+    ],
+    "cover": {
+      "alt": "A hand opening the door of a beauty salon"
+    },
+    "figure": {
+      "value": "+108%",
+      "label": "direction requests"
+    }
+  }
+}

@@ -1,15 +1,15 @@
 <div class="cookie" role="dialog" aria-labelledby="cookie-title" tabindex="-1" hidden>
-  <p class="cookie__title" id="cookie-title">Мы используем cookie</p>
-  <p>Необходимые cookie нужны для работы сайта. Аналитические помогают нам делать его удобнее — включим их только с вашего согласия.</p>
-  <p>Подробнее в <a href="/ru/privacy.html">Политике конфиденциальности</a></p>
+  <p class="cookie__title" id="cookie-title">{{t.cookie.title}}</p>
+  <p>{{t.cookie.text}}</p>
+  <p>{{t.cookie.more}} <a href="{{base}}/privacy.html">{{t.cookie.policy}}</a></p>
   <div class="cookie__settings" id="cookie-settings" hidden>
-    <label><input type="checkbox" checked disabled> Необходимые (всегда включены)</label>
-    <label><input type="checkbox" name="analytics"> Аналитические</label>
-    <button class="button button--secondary" type="button" data-cookie-save>Сохранить выбор</button>
+    <label><input type="checkbox" checked disabled> {{t.cookie.necessary}}</label>
+    <label><input type="checkbox" name="analytics"> {{t.cookie.analytics}}</label>
+    <button class="button button--secondary" type="button" data-cookie-save>{{t.cookie.save}}</button>
   </div>
   <div class="cookie__actions">
-    <button class="button button--secondary" type="button" data-cookie-all>Принять все</button>
-    <button class="button button--secondary" type="button" data-cookie-necessary>Только необходимые</button>
+    <button class="button button--secondary" type="button" data-cookie-all>{{t.cookie.all}}</button>
+    <button class="button button--secondary" type="button" data-cookie-necessary>{{t.cookie.onlyNecessary}}</button>
   </div>
-  <button class="cookie__more" type="button" aria-expanded="false" aria-controls="cookie-settings">Настроить</button>
+  <button class="cookie__more" type="button" aria-expanded="false" aria-controls="cookie-settings">{{t.cookie.customize}}</button>
 </div>

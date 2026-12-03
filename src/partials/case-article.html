@@ -1,7 +1,7 @@
 <article>
   <div class="container">
     <header class="case-head">
-      <nav class="crumbs" aria-label="Хлебные крошки"><a href="/ru/cases.html">Кейсы</a> / <span aria-current="page">{{case.name}}</span></nav>
+      <nav class="crumbs" aria-label="{{t.case.crumbs}}"><a href="{{base}}/cases.html">{{t.common.cases}}</a> / <span aria-current="page">{{case.name}}</span></nav>
       <p class="eyebrow">{{case.category}}</p>
       <h1 class="h1">{{case.title}}</h1>
       <p class="case-head__lead">{{case.lead}}</p>
@@ -15,7 +15,7 @@
     {{/if}}
 
     <section class="case-results" aria-labelledby="results-title">
-      <h2 class="eyebrow" id="results-title">Результаты</h2>
+      <h2 class="eyebrow" id="results-title">{{t.case.results}}</h2>
       <ul>{{#each case.results}}<li class="cap"><b>{{value}}</b><span>{{label}}</span></li>{{/each}}</ul>
     </section>
 
@@ -23,8 +23,8 @@
     {{#each case.story}}<div class="story__row"><h2>{{heading}}</h2><p>{{text}}</p></div>{{/each}}
     </div>
 
-    <a class="next-case" href="/ru/case-{{next.slug}}.html">
-      <span><small>Следующий кейс</small>{{next.title}}</span>
+    <a class="next-case" href="{{base}}/case-{{next.slug}}.html">
+      <span><small>{{t.case.next}}</small>{{next.title}}</span>
       <img src="/images/icons/arrow-right-accent.svg" alt="" width="20" height="20">
     </a>
   </div>

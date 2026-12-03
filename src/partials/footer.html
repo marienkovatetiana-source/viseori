@@ -2,9 +2,9 @@
   <div class="container">
     <div class="footer__grid">
       <div class="footer__brand">
-        <a class="logo" href="/ru/"><img src="/images/logo.webp" srcset="/images/logo-300.webp 300w, /images/logo.webp 450w" sizes="(min-width: 768px) 148px, 120px" alt="VISEORI" width="450" height="120"></a>
-        <p class="footer__about footer__wide">Сайты, SEO, реклама и SMM для роста бизнеса.</p>
-        <p class="footer__about footer__narrow">Digital-агентство полного цикла</p>
+        <a class="logo" href="{{base}}/"><img src="/images/logo.webp" srcset="/images/logo-300.webp 300w, /images/logo.webp 450w" sizes="(min-width: 768px) 148px, 120px" alt="VISEORI" width="450" height="120"></a>
+        <p class="footer__about footer__wide">{{t.footer.about}}</p>
+        <p class="footer__about footer__narrow">{{t.footer.aboutShort}}</p>
         <ul class="footer__socials footer__wide">
           <li><a href="https://www.linkedin.com/company/viseori" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="https://www.instagram.com/viseori" target="_blank" rel="noopener">Instagram</a></li>
@@ -12,34 +12,34 @@
         </ul>
       </div>
 
-      <nav aria-label="Навигация в футере">
-        <p class="footer__title footer__wide">Навигация</p>
+      <nav aria-label="{{t.footer.navLabel}}">
+        <p class="footer__title footer__wide">{{t.footer.nav}}</p>
         <ul class="footer__list footer__nav">
-          <li><a href="/ru/">Главная</a></li>
-          <li><a href="/ru/services.html">Услуги</a></li>
-          <li><a href="/ru/cases.html">Кейсы</a></li>
-          <li><a href="/ru/about.html">О нас</a></li>
-          <li><a href="/ru/service-area.html">Зона обслуживания</a></li>
-          <li><a href="/ru/contacts.html">Контакты</a></li>
+          <li><a href="{{base}}/">{{t.common.home}}</a></li>
+          <li><a href="{{base}}/services.html">{{t.common.services}}</a></li>
+          <li><a href="{{base}}/cases.html">{{t.common.cases}}</a></li>
+          <li><a href="{{base}}/about.html">{{t.common.about}}</a></li>
+          <li><a href="{{base}}/service-area.html">{{t.common.area}}</a></li>
+          <li><a href="{{base}}/contacts.html">{{t.common.contacts}}</a></li>
         </ul>
       </nav>
 
       <div class="footer__wide">
-        <p class="footer__title">Услуги</p>
+        <p class="footer__title">{{t.common.services}}</p>
         <ul class="footer__list">
-          <li><a href="/ru/services.html#development">Разработка сайтов</a></li>
-          <li><a href="/ru/services.html#seo">SEO-продвижение</a></li>
-          <li><a href="/ru/services.html#google">Реклама в Google и Meta</a></li>
-          <li><a href="/ru/services.html#smm">SMM</a></li>
-          <li><a href="/ru/services.html#amazon">Продвижение на Amazon</a></li>
+          <li><a href="{{base}}/services.html#development">{{t.common.development}}</a></li>
+          <li><a href="{{base}}/services.html#seo">{{t.common.seo}}</a></li>
+          <li><a href="{{base}}/services.html#google">{{t.footer.ads}}</a></li>
+          <li><a href="{{base}}/services.html#smm">SMM</a></li>
+          <li><a href="{{base}}/services.html#amazon">{{t.common.amazon}}</a></li>
         </ul>
       </div>
 
       <div class="footer__wide">
-        <p class="footer__title">Контакты</p>
+        <p class="footer__title">{{t.common.contacts}}</p>
         <ul class="footer__list">
           <li><a href="#">Telegram</a></li>
-          <li>Киев · Каунас</li>
+          <li>{{t.footer.offices}}</li>
         </ul>
       </div>
 
@@ -51,10 +51,10 @@
     </div>
 
     <div class="footer__bottom">
-      <p>© VISEORI<span class="footer__wide">. Все права защищены.</span></p>
+      <p>© VISEORI<span class="footer__wide">{{t.footer.rights}}</span></p>
       <div class="footer__legal">
-        <a href="/ru/privacy.html">Политика конфиденциальности</a>
-        <button type="button" data-cookie-open>Настройки cookie</button>
+        <a href="{{base}}/privacy.html">{{t.footer.privacy}}</a>
+        <button type="button" data-cookie-open>{{t.footer.cookies}}</button>
       </div>
     </div>
   </div>

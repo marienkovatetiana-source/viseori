@@ -9,12 +9,14 @@
 <link rel="apple-touch-icon" href="/favicon-180.png">
 {{#unless seo.noindex}}
 <link rel="canonical" href="{{url}}">
-<link rel="alternate" hreflang="ru" href="{{url}}">
-<link rel="alternate" hreflang="x-default" href="{{url}}">
+<link rel="alternate" hreflang="ru" href="{{alternates.ru}}">
+<link rel="alternate" hreflang="en" href="{{alternates.en}}">
+<link rel="alternate" hreflang="x-default" href="{{alternates.en}}">
 {{/unless}}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VISEORI">
-<meta property="og:locale" content="ru_RU">
+<meta property="og:locale" content="{{t.meta.ogLocale}}">
+<meta property="og:locale:alternate" content="{{altLocale}}">
 <meta property="og:title" content="{{seo.title}}">
 <meta property="og:description" content="{{seo.description}}">
 <meta property="og:url" content="{{url}}">

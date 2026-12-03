@@ -1,49 +1,49 @@
-<a class="skip-link" href="#main">К содержимому</a>
+<a class="skip-link" href="#main">{{t.header.skip}}</a>
 <header class="header">
   <div class="container header__inner">
-    <a class="logo" href="/ru/"><img src="/images/logo.webp" srcset="/images/logo-300.webp 300w, /images/logo.webp 450w" sizes="123px" alt="VISEORI" width="450" height="120"></a>
-    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Меню"><span></span><span></span><span></span></button>
+    <a class="logo" href="{{base}}/"><img src="/images/logo.webp" srcset="/images/logo-300.webp 300w, /images/logo.webp 450w" sizes="123px" alt="VISEORI" width="450" height="120"></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{{t.header.menu}}"><span></span><span></span><span></span></button>
 
     <div class="header__menu" id="site-nav">
-      <nav class="nav" aria-label="Основное меню">
+      <nav class="nav" aria-label="{{t.header.mainNav}}">
         <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="/ru/" {{#if active.home}}aria-current="page"{{/if}}>Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="{{base}}/" {{#if active.home}}aria-current="page"{{/if}}>{{t.common.home}}</a></li>
           <li class="nav__item nav__item--services">
-            <a class="nav__link" href="/ru/services.html" data-services-link {{#if active.services}}aria-current="page"{{/if}}>Услуги</a>
-            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="services-menu" aria-label="Список услуг"></button>
+            <a class="nav__link" href="{{base}}/services.html" data-services-link {{#if active.services}}aria-current="page"{{/if}}>{{t.common.services}}</a>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="services-menu" aria-label="{{t.header.servicesList}}"></button>
             <div class="submenu" id="services-menu">
               <ul class="submenu__list">
-                <li><a class="submenu__item" href="/ru/services.html"><span class="submenu__icon icon-tile"><img src="/images/icons/strategy.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">Digital-стратегия</span><span class="submenu__text">Анализ рынка и план продвижения</span><span class="submenu__price">входит в проект</span></span></a></li>
-                <li><a class="submenu__item" href="/ru/services.html#development"><span class="submenu__icon icon-tile"><img src="/images/icons/web.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">Разработка сайтов</span><span class="submenu__text">Лендинги, сайты, магазины, чат-боты</span><span class="submenu__price">от €700</span></span></a></li>
-                <li><a class="submenu__item" href="/ru/services.html#seo"><span class="submenu__icon icon-tile"><img src="/images/icons/seo.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">SEO-продвижение</span><span class="submenu__text">Аудит, семантика, контент, ссылки</span><span class="submenu__price">от €400/мес</span></span></a></li>
-                <li><a class="submenu__item" href="/ru/services.html#google"><span class="submenu__icon icon-tile"><img src="/images/icons/google.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">Реклама в Google</span><span class="submenu__text">Поиск, Shopping, YouTube</span><span class="submenu__price">от €350/мес</span></span></a></li>
-                <li><a class="submenu__item" href="/ru/services.html#meta"><span class="submenu__icon icon-tile"><img src="/images/icons/meta.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">Реклама в Meta</span><span class="submenu__text">Instagram и Facebook</span><span class="submenu__price">от €350/мес</span></span></a></li>
-                <li><a class="submenu__item" href="/ru/services.html#smm"><span class="submenu__icon icon-tile"><img src="/images/icons/smm.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">SMM</span><span class="submenu__text">Контент-план, ведение, креативы</span><span class="submenu__price">от €450/мес</span></span></a></li>
-                <li><a class="submenu__item" href="/ru/services.html#amazon"><span class="submenu__icon icon-tile"><img src="/images/icons/amazon.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">Продвижение на Amazon</span><span class="submenu__text">Запуск, листинги, PPC</span><span class="submenu__price">от €600/мес</span></span></a></li>
-                <li class="submenu__all"><a href="/ru/services.html">Все услуги и пакеты <img src="/images/icons/arrow-right-accent.svg" alt="" width="20" height="20"></a></li>
+                <li><a class="submenu__item" href="{{base}}/services.html"><span class="submenu__icon icon-tile"><img src="/images/icons/strategy.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">{{t.services.strategy}}</span><span class="submenu__text">{{t.services.strategyText}}</span><span class="submenu__price">{{t.services.strategyPrice}}</span></span></a></li>
+                <li><a class="submenu__item" href="{{base}}/services.html#development"><span class="submenu__icon icon-tile"><img src="/images/icons/web.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">{{t.common.development}}</span><span class="submenu__text">{{t.services.developmentText}}</span><span class="submenu__price">{{t.services.developmentPrice}}</span></span></a></li>
+                <li><a class="submenu__item" href="{{base}}/services.html#seo"><span class="submenu__icon icon-tile"><img src="/images/icons/seo.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">{{t.common.seo}}</span><span class="submenu__text">{{t.services.seoText}}</span><span class="submenu__price">{{t.services.seoPrice}}</span></span></a></li>
+                <li><a class="submenu__item" href="{{base}}/services.html#google"><span class="submenu__icon icon-tile"><img src="/images/icons/google.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">{{t.services.google}}</span><span class="submenu__text">{{t.services.googleText}}</span><span class="submenu__price">{{t.services.adsPrice}}</span></span></a></li>
+                <li><a class="submenu__item" href="{{base}}/services.html#meta"><span class="submenu__icon icon-tile"><img src="/images/icons/meta.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">{{t.services.meta}}</span><span class="submenu__text">{{t.services.metaText}}</span><span class="submenu__price">{{t.services.adsPrice}}</span></span></a></li>
+                <li><a class="submenu__item" href="{{base}}/services.html#smm"><span class="submenu__icon icon-tile"><img src="/images/icons/smm.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">SMM</span><span class="submenu__text">{{t.services.smmText}}</span><span class="submenu__price">{{t.services.smmPrice}}</span></span></a></li>
+                <li><a class="submenu__item" href="{{base}}/services.html#amazon"><span class="submenu__icon icon-tile"><img src="/images/icons/amazon.svg" alt="" width="20" height="20"></span><span><span class="submenu__title">{{t.common.amazon}}</span><span class="submenu__text">{{t.services.amazonText}}</span><span class="submenu__price">{{t.services.amazonPrice}}</span></span></a></li>
+                <li class="submenu__all"><a href="{{base}}/services.html">{{t.services.all}} <img src="/images/icons/arrow-right-accent.svg" alt="" width="20" height="20"></a></li>
               </ul>
             </div>
           </li>
-          <li class="nav__item"><a class="nav__link" href="/ru/cases.html" {{#if active.cases}}aria-current="page"{{/if}}>Кейсы</a></li>
-          <li class="nav__item"><a class="nav__link" href="/ru/about.html" {{#if active.about}}aria-current="page"{{/if}}>О нас</a></li>
-          <li class="nav__item nav__item--mobile"><a class="nav__link" href="/ru/service-area.html">Зона обслуживания</a></li>
-          <li class="nav__item"><a class="nav__link" href="/ru/contacts.html" {{#if active.contacts}}aria-current="page"{{/if}}>Контакты</a></li>
+          <li class="nav__item"><a class="nav__link" href="{{base}}/cases.html" {{#if active.cases}}aria-current="page"{{/if}}>{{t.common.cases}}</a></li>
+          <li class="nav__item"><a class="nav__link" href="{{base}}/about.html" {{#if active.about}}aria-current="page"{{/if}}>{{t.common.about}}</a></li>
+          <li class="nav__item nav__item--mobile"><a class="nav__link" href="{{base}}/service-area.html">{{t.common.area}}</a></li>
+          <li class="nav__item"><a class="nav__link" href="{{base}}/contacts.html" {{#if active.contacts}}aria-current="page"{{/if}}>{{t.common.contacts}}</a></li>
         </ul>
       </nav>
 
       <div class="header__actions">
         <div class="lang">
-          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-list" aria-label="Язык сайта: русский">
-            <span class="lang__code">RU</span>
-            <span class="lang__name">Русский</span>
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-list" aria-label="{{t.header.langLabel}}">
+            <span class="lang__code">{{t.meta.code}}</span>
+            <span class="lang__name">{{t.meta.name}}</span>
           </button>
           <ul class="lang__list" id="lang-list" hidden>
-            <li><a class="lang__item" href="/ru/" lang="ru" aria-current="true">Русский</a></li>
-            <li><span class="lang__item" lang="en">English <small>Coming soon</small></span></li>
+            <li><a class="lang__item" href="{{paths.ru}}" lang="ru" hreflang="ru"{{#if isRu}} aria-current="true"{{/if}}>Русский</a></li>
+            <li><a class="lang__item" href="{{paths.en}}" lang="en" hreflang="en"{{#if isEn}} aria-current="true"{{/if}}>English</a></li>
             <li><span class="lang__item" lang="uk">Українська <small>Незабаром</small></span></li>
           </ul>
         </div>
-        <a class="button button--primary button--small" href="/ru/contacts.html">Связаться с нами</a>
+        <a class="button button--primary button--small" href="{{base}}/contacts.html">{{t.header.contact}}</a>
         <p class="header__contacts"><a href="#">Telegram</a></p>
       </div>
     </div>

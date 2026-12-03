@@ -40,6 +40,11 @@ export function initHeader() {
 
   if (lang && langToggle && langList) {
     langToggle.addEventListener('click', () => setLang(langList.hidden));
+    lang.querySelectorAll('a.lang__item').forEach((a) => {
+      a.addEventListener('click', () => {
+        a.hash = location.hash;
+      });
+    });
     lang.addEventListener('focusout', (event) => {
       if (event.relatedTarget && !lang.contains(event.relatedTarget)) setLang(false);
     });
