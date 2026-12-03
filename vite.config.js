@@ -29,7 +29,6 @@ const organization = JSON.stringify({
   url: pageUrl('index'),
   logo: `${SITE_URL}/favicon-512.png`,
   image: `${SITE_URL}/og-image.jpg`,
-  email: 'info@viseori.com',
   areaServed: ['UA', 'EU', 'US'],
 });
 

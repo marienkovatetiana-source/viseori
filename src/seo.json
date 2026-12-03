@@ -16,7 +16,7 @@
   },
   "contacts": {
     "title": "Контакты VISEORI: обсудить сайт, SEO или рекламу",
-    "description": "Оставьте заявку или напишите в Telegram — ответим за 1 рабочий день. Бесплатная консультация, NDA по запросу.",
+    "description": "Напишите нам в Telegram: расскажите о бизнесе и задаче. Свяжемся в рабочее время. Бесплатная консультация, NDA по запросу.",
     "nav": "contacts"
   },
   "service-area": {
@@ -27,11 +27,6 @@
     "title": "Кейсы VISEORI: сайты, SEO, реклама и Amazon",
     "description": "Кейсы VISEORI: разработка сайтов, SEO, реклама в Google и Meta, продвижение на Amazon. Названия клиентов скрыты по NDA.",
     "nav": "cases"
-  },
-  "thank-you": {
-    "title": "Заявка отправлена — VISEORI",
-    "description": "Подтверждение отправки формы.",
-    "noindex": true
   },
   "404": {
     "title": "Страница не найдена — VISEORI",

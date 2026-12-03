@@ -56,6 +56,7 @@
 .case__figure { position: absolute; z-index: 1; top: 240px; left: 24px; right: 24px; translate: 0 -100%; display: grid; color: var(--text); font-size: var(--fs-small); }
 .case__figure b { color: var(--accent-alt); font: 700 var(--fs-h2)/var(--lh-tight) var(--font-heading); letter-spacing: var(--ls-tight); }
 .case__body { display: flex; flex: 1; flex-direction: column; gap: 16px; padding: 16px 24px 24px; }
+.case__body p { color: var(--text-soft); font-size: var(--fs-small); }
 .case__link { color: var(--text); font-weight: 600; }
 .case__link::after { content: ''; position: absolute; z-index: 1; inset: 0; }
 

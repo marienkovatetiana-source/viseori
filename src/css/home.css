@@ -61,7 +61,8 @@
   .projects { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); grid-template-rows: 1fr 1fr; }
   .project--main { grid-row: span 2; }
   .project--main .project__visual { flex: 1; min-height: 220px; height: 0; }
-  .project--small { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .project--small { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  .project--small .h3 { font-size: var(--fs-title); line-height: var(--lh-text); }
 }
 
 /* ---------- reviews ---------- */
@@ -78,7 +79,7 @@
 @media (min-width: 1024px) {
   .reviews__list { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px; }
   .review { padding: 32px; }
-  .review:first-child { grid-row: span 2; justify-content: center; gap: 32px; }
+  .review:first-child { grid-row: span 3; justify-content: center; gap: 32px; }
 }
 
 /* ---------- process ---------- */
