@@ -9,9 +9,9 @@
     </header>
 
     {{#if case.hero}}
-    <img class="case-cover" src="{{case.hero.src}}" alt="{{case.hero.alt}}" width="{{case.hero.width}}" height="{{case.hero.height}}">
+    <img class="case-cover" src="{{case.hero.src}}" srcset="{{case.hero.srcset}}" sizes="(min-width: 1440px) 1280px, 92vw" alt="{{case.hero.alt}}" width="{{case.hero.width}}" height="{{case.hero.height}}">
     {{else}}
-    <img class="case-cover" src="{{case.cover.src}}" alt="{{case.cover.alt}}" width="{{case.cover.width}}" height="{{case.cover.height}}">
+    <img class="case-cover" src="{{case.cover.src}}" srcset="{{case.cover.srcset}}" sizes="(min-width: 1440px) 1280px, 92vw" alt="{{case.cover.alt}}" width="{{case.cover.width}}" height="{{case.cover.height}}">
     {{/if}}
 
     <section class="case-results" aria-labelledby="results-title">

@@ -61,6 +61,7 @@
     ],
     "cover": {
       "src": "/images/cases/dev-transport.webp",
+      "srcset": "/images/cases/dev-transport-480.webp 480w, /images/cases/dev-transport-768.webp 768w, /images/cases/dev-transport-1024.webp 1024w, /images/cases/dev-transport.webp 1196w",
       "width": 1196,
       "height": 754,
       "alt": "Кабина белого грузовика с включённой фарой на мокрой дороге"
@@ -71,6 +72,7 @@
     },
     "hero": {
       "src": "/images/cases/dev-transport-wide.webp",
+      "srcset": "/images/cases/dev-transport-wide-768.webp 768w, /images/cases/dev-transport-wide-1024.webp 1024w, /images/cases/dev-transport-wide.webp 1536w",
       "width": 1536,
       "height": 1024,
       "alt": "Кабина белого грузовика с включённой фарой на мокрой дороге"
@@ -138,6 +140,7 @@
     ],
     "cover": {
       "src": "/images/cases/ads-windows.webp",
+      "srcset": "/images/cases/ads-windows-480.webp 480w, /images/cases/ads-windows-768.webp 768w, /images/cases/ads-windows-1024.webp 1024w, /images/cases/ads-windows.webp 1536w",
       "width": 1536,
       "height": 1024,
       "alt": "Руки монтажника в перчатках проверяют окно строительным уровнем"
@@ -209,6 +212,7 @@
     ],
     "cover": {
       "src": "/images/cases/seo-dental.webp",
+      "srcset": "/images/cases/seo-dental-480.webp 480w, /images/cases/seo-dental-768.webp 768w, /images/cases/seo-dental-1024.webp 1024w, /images/cases/seo-dental.webp 1206w",
       "width": 1206,
       "height": 800,
       "alt": "Стоматологическое зеркало и инструменты на металлическом лотке"
@@ -280,6 +284,7 @@
     ],
     "cover": {
       "src": "/images/cases/smm-beauty.webp",
+      "srcset": "/images/cases/smm-beauty-480.webp 480w, /images/cases/smm-beauty-768.webp 768w, /images/cases/smm-beauty-1024.webp 1024w, /images/cases/smm-beauty.webp 1536w",
       "width": 1536,
       "height": 1024,
       "alt": "Руки мастера с ножницами во время стрижки"
@@ -351,6 +356,7 @@
     ],
     "cover": {
       "src": "/images/cases/amazon.webp",
+      "srcset": "/images/cases/amazon-480.webp 480w, /images/cases/amazon-768.webp 768w, /images/cases/amazon-1024.webp 1024w, /images/cases/amazon.webp 1536w",
       "width": 1536,
       "height": 1024,
       "alt": "Руки заклеивают картонную посылку скотчем на складе"
@@ -422,6 +428,7 @@
     ],
     "cover": {
       "src": "/images/cases/seo-heating.webp",
+      "srcset": "/images/cases/seo-heating-480.webp 480w, /images/cases/seo-heating-768.webp 768w, /images/cases/seo-heating-1024.webp 1024w, /images/cases/seo-heating.webp 1536w",
       "width": 1536,
       "height": 1024,
       "alt": "Руки в перчатках подключают радиатор разводным ключом"
@@ -497,6 +504,7 @@
     ],
     "cover": {
       "src": "/images/cases/local-seo.webp",
+      "srcset": "/images/cases/local-seo-480.webp 480w, /images/cases/local-seo-768.webp 768w, /images/cases/local-seo-1024.webp 1024w, /images/cases/local-seo.webp 1536w",
       "width": 1536,
       "height": 1024,
       "alt": "Рука открывает дверь салона красоты"
