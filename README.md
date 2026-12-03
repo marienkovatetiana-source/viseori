@@ -9,6 +9,9 @@ Some of the content is demo material, replaced to comply with NDA.
 
 ![VISEORI home page](screenshots/home.jpg)
 
+Lighthouse 13 (live site, 7 pages, mobile and desktop): Performance 100, Best Practices 100,
+SEO 100, Accessibility 96–100.
+
 ## Run
 
 ```bash
