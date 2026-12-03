@@ -1,11 +1,42 @@
-.h1, .h2, .h3, .h4 { font-family: var(--font-heading); color: var(--text); font-weight: 700; }
-.h1 { font-size: var(--fs-display); line-height: 1; letter-spacing: var(--ls-tight); max-width: 820px; }
-.h2 { font-size: var(--fs-h2); line-height: var(--lh-tight); letter-spacing: var(--ls-tight); }
-.h3 { font-size: var(--fs-h3); line-height: var(--lh-snug); letter-spacing: 0; }
-.h4 { font-size: var(--fs-title); line-height: var(--lh-text); font-weight: 600; letter-spacing: 0; }
+.h1,
+.h2,
+.h3,
+.h4 {
+  font-family: var(--font-heading);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.h1 {
+  font-size: var(--fs-display);
+  line-height: 1;
+  letter-spacing: var(--ls-tight);
+  max-width: 820px;
+}
+
+.h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+}
+
+.h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-snug);
+  letter-spacing: 0;
+}
+
+.h4 {
+  font-size: var(--fs-title);
+  line-height: var(--lh-text);
+  font-weight: 600;
+  letter-spacing: 0;
+}
 
 @media (max-width: 767px) {
-  .h1 { letter-spacing: var(--ls-tight); }
+  .h1 {
+    letter-spacing: var(--ls-tight);
+  }
 }
 
 .eyebrow {
@@ -17,5 +48,10 @@
   text-transform: uppercase;
 }
 
-.accent { color: var(--accent); }
-.muted { color: var(--text-soft); }
+.accent {
+  color: var(--accent);
+}
+
+.muted {
+  color: var(--text-soft);
+}

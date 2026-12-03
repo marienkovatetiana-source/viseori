@@ -7,20 +7,72 @@
   justify-items: center;
   gap: 12px;
 }
-.floating__top, .floating__chat { display: grid; place-items: center; border-radius: 50%; cursor: pointer; }
-.floating__top { width: 44px; height: 44px; background: var(--surface); border: 1px solid var(--line-strong); }
-.floating__top[hidden] { display: none; }
-.floating__top { color: var(--text); transition: var(--transition); }
-.floating__arrow { width: 24px; height: 24px; background: currentColor; rotate: 180deg; mask: url('../images/icons/chevron-top.svg') center / contain no-repeat; }
-.floating__top:hover, .floating__top:focus-visible { border-color: var(--accent); color: var(--accent); }
-.floating__chat { transition: var(--transition); }
-.floating__chat:hover, .floating__chat:focus-visible { translate: 0 -2px; }
-.floating__chat { width: 48px; height: 48px; background: var(--accent-alt); }
 
-html.field-focused .floating,
-html.menu-open .floating { display: none; }
+.floating__top,
+.floating__chat {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.floating__top {
+  width: 44px;
+  height: 44px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+}
+
+.floating__top[hidden] {
+  display: none;
+}
+
+.floating__top {
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.floating__arrow {
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  rotate: 180deg;
+  mask: url('../images/icons/chevron-top.svg') center / contain no-repeat;
+}
+
+.floating__top:hover,
+.floating__top:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.floating__chat {
+  transition: var(--transition);
+}
+
+.floating__chat:hover,
+.floating__chat:focus-visible {
+  translate: 0 -2px;
+}
+
+.floating__chat {
+  width: 48px;
+  height: 48px;
+  background: var(--accent-alt);
+}
+
+html.menu-open .floating {
+  display: none;
+}
 
 @media (min-width: 768px) {
-  .floating { right: 24px; bottom: calc(24px + var(--lift, 0px)); }
-  .floating__chat { width: 56px; height: 56px; }
+  .floating {
+    right: 24px;
+    bottom: calc(24px + var(--lift, 0px));
+  }
+
+  .floating__chat {
+    width: 56px;
+    height: 56px;
+  }
 }

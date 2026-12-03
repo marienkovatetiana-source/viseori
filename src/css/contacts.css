@@ -1,19 +1,89 @@
-.contacts-hero { padding-block: 48px var(--section-space); }
-.contacts__intro { display: grid; gap: 24px; justify-items: start; }
-.contacts .eyebrow { margin: 0; }
-.contacts__lead { max-width: 640px; font-size: var(--fs-title); }
-.contacts__button { justify-self: stretch; }
-.contacts__badges { display: flex; flex-wrap: wrap; gap: 8px 12px; }
-
-.offices__list { display: grid; gap: 16px; margin-top: 32px; }
-.offices__list li { display: grid; gap: 12px; align-content: start; padding: 24px; background: var(--surface); border-radius: var(--radius-card); font-size: var(--fs-small); }
-.offices h2 { margin-top: 16px; }
-.offices h3 { color: var(--text); font: 600 var(--fs-title)/var(--lh-text) var(--font-heading); letter-spacing: 0; }
-.offices h3::after { content: ''; display: block; width: 32px; height: 3px; margin-top: 12px; background: var(--line); border-radius: 2px; }
-.offices__zone { color: var(--text-soft); }
-@media (min-width: 768px) {
-  .contacts__button { justify-self: start; }
-  .offices__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-  .offices__list li { padding: 32px; }
+.contacts-hero {
+  padding-block: 48px var(--section-space);
 }
-@media (min-width: 1024px) { .contacts-hero { padding-top: 96px; } }
+
+.contacts__intro {
+  display: grid;
+  gap: 24px;
+  justify-items: start;
+}
+
+.contacts .eyebrow {
+  margin: 0;
+}
+
+.contacts__lead {
+  max-width: 640px;
+  font-size: var(--fs-title);
+}
+
+.contacts__button {
+  justify-self: stretch;
+}
+
+.contacts__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.offices__list {
+  display: grid;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.offices__list li {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  padding: 24px;
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  font-size: var(--fs-small);
+}
+
+.offices h2 {
+  margin-top: 16px;
+}
+
+.offices h3 {
+  color: var(--text);
+  font: 600 var(--fs-title)/var(--lh-text) var(--font-heading);
+  letter-spacing: 0;
+}
+
+.offices h3::after {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 3px;
+  margin-top: 12px;
+  background: var(--line);
+  border-radius: 2px;
+}
+
+.offices__zone {
+  color: var(--text-soft);
+}
+
+@media (min-width: 768px) {
+  .contacts__button {
+    justify-self: start;
+  }
+
+  .offices__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .offices__list li {
+    padding: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contacts-hero {
+    padding-top: 96px;
+  }
+}

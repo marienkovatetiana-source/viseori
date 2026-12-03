@@ -1,8 +1,32 @@
-.lead__box { display: grid; gap: 24px; justify-items: center; padding: 48px 24px; background: var(--surface); border-radius: var(--radius-card); text-align: center; }
-.lead__box .eyebrow { margin: 0; }
-.lead__text { max-width: 640px; font-size: var(--fs-title); }
-.lead__button { justify-self: stretch; }
+.lead__box {
+  display: grid;
+  gap: 24px;
+  justify-items: center;
+  padding: 48px 24px;
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  text-align: center;
+}
+
+.lead__box .eyebrow {
+  margin: 0;
+}
+
+.lead__text {
+  max-width: 640px;
+  font-size: var(--fs-title);
+}
+
+.lead__button {
+  justify-self: stretch;
+}
+
 @media (min-width: 768px) {
-  .lead__box { padding: 64px 48px; }
-  .lead__button { justify-self: center; }
+  .lead__box {
+    padding: 64px 48px;
+  }
+
+  .lead__button {
+    justify-self: center;
+  }
 }

@@ -18,7 +18,7 @@ const pages = (dir = root) =>
     return entry.name.endsWith('.html') && entry.name !== 'ui-kit.html' ? [file] : [];
   });
 
-const SITE_URL = (process.env.SITE_URL || 'https://viseori.com').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://viseori.vercel.app').replace(/\/$/, '');
 const pageUrl = (name) => `${SITE_URL}/ru/${name === 'index' ? '' : `${name}.html`}`;
 
 const organization = JSON.stringify({
@@ -33,10 +33,13 @@ const organization = JSON.stringify({
 });
 
 function sitemap() {
+  let out;
   return {
     name: 'sitemap',
+    configResolved(config) {
+      out = path.resolve(config.root, config.build.outDir);
+    },
     closeBundle() {
-      const out = path.resolve(import.meta.dirname, 'dist');
       const urls = Object.entries(seo)
         .filter(([, page]) => !page.noindex)
         .map(([name]) => `  <url><loc>${pageUrl(name)}</loc></url>`)
@@ -61,6 +64,7 @@ export default defineConfig({
         const index = cases.findIndex((item) => `case-${item.slug}` === name);
         return {
           seo: page,
+          cases,
           case: cases[index],
           next: cases[(index + 1) % cases.length],
           active: page.nav ? { [page.nav]: true } : {},

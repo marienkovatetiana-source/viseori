@@ -1,6 +1,20 @@
 @media (hover: hover) {
-  .card--link:hover, .package:hover, .project:hover, .case:hover { scale: 1.03; }
-  .project__visual, .case__preview, .team__photos img { transition: var(--transition); }
-  .project:hover .project__visual, .case:hover .case__preview, .team__photos li:hover img { scale: 1.06; }
-}
+  .card--link:hover,
+  .package:hover,
+  .project:hover,
+  .case:hover {
+    scale: 1.03;
+  }
 
+  .project__visual,
+  .case__preview,
+  .team__photos img {
+    transition: var(--transition);
+  }
+
+  .project:hover .project__visual,
+  .case:hover .case__preview,
+  .team__photos li:hover img {
+    scale: 1.06;
+  }
+}

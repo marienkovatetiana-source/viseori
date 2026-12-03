@@ -25,76 +25,18 @@
             <button class="tab" type="button" data-filter="amazon" aria-pressed="false">Amazon</button>
           </div>
           <ul class="cases__grid" data-cases>
-            <li class="case" data-category="sites">
-              <img class="case__preview" src="/images/cases/dev-transport.webp" alt="" width="1196" height="754" loading="lazy">
-              <p class="case__tag tag">Разработка · NDA</p>
-              <p class="case__figure"><b>+140%</b><span>заявок в месяц</span></p>
+            {{#each cases}}
+            <li class="case" data-category="{{filter}}">
+              <img class="case__preview" src="{{cover.src}}" alt="" width="{{cover.width}}" height="{{cover.height}}" loading="lazy">
+              <p class="case__tag tag">{{tag}}</p>
+              <p class="case__figure"><b>{{figure.value}}</b><span>{{figure.label}}</span></p>
               <div class="case__body">
-                <h2 class="h3">Транспортная компания, Антверпен</h2>
-                <p class="muted">Разработали сайт транспортной компании для привлечения клиентов и получения заявок на перевозки.</p>
-                <a class="case__link" href="/ru/case-transport-site.html">Смотреть кейс →</a>
+                <h2 class="h3">{{name}}</h2>
+                <p class="muted">{{description}}</p>
+                <a class="case__link" href="/ru/case-{{slug}}.html">Смотреть кейс →</a>
               </div>
             </li>
-            <li class="case" data-category="google">
-              <img class="case__preview" src="/images/cases/ads-windows.webp" alt="" width="1536" height="1024" loading="lazy">
-              <p class="case__tag tag">Google Ads · NDA</p>
-              <p class="case__figure"><b>−42%</b><span>стоимость заявки</span></p>
-              <div class="case__body">
-                <h2 class="h3">Окна и остекление, Киев</h2>
-                <p class="muted">Увеличили количество заявок на установку окон и снизили стоимость привлечения клиентов.</p>
-                <a class="case__link" href="/ru/case-ads-windows.html">Смотреть кейс →</a>
-              </div>
-            </li>
-            <li class="case" data-category="seo">
-              <img class="case__preview" src="/images/cases/seo-dental.webp" alt="" width="1206" height="800" loading="lazy">
-              <p class="case__tag tag">SEO · NDA</p>
-              <p class="case__figure"><b>+150%</b><span>заявок из поиска</span></p>
-              <div class="case__body">
-                <h2 class="h3">Стоматологическая клиника, Киев</h2>
-                <p class="muted">Увеличили посещаемость сайта стоматологии и количество обращений пациентов из органического поиска.</p>
-                <a class="case__link" href="/ru/case-seo-dental.html">Смотреть кейс →</a>
-              </div>
-            </li>
-            <li class="case" data-category="meta">
-              <img class="case__preview" src="/images/cases/smm-beauty.webp" alt="" width="1536" height="1024" loading="lazy">
-              <p class="case__tag tag">Meta Ads и SMM · NDA</p>
-              <p class="case__figure"><b>+95%</b><span>записей из Meta</span></p>
-              <div class="case__body">
-                <h2 class="h3">Салон красоты, Антверпен</h2>
-                <p class="muted">Увеличили количество записей в салон через рекламу в Instagram и Facebook.</p>
-                <a class="case__link" href="/ru/case-smm-beauty.html">Смотреть кейс →</a>
-              </div>
-            </li>
-            <li class="case" data-category="amazon">
-              <img class="case__preview" src="/images/cases/amazon.webp" alt="" width="1536" height="1024" loading="lazy">
-              <p class="case__tag tag">Amazon · NDA</p>
-              <p class="case__figure"><b>+76%</b><span>выручка от продаж</span></p>
-              <div class="case__body">
-                <h2 class="h3">Бренд товаров для дома, Берлин</h2>
-                <p class="muted">Увеличили продажи на Amazon за счёт оптимизации рекламы и карточек товаров.</p>
-                <a class="case__link" href="/ru/case-amazon-seller.html">Смотреть кейс →</a>
-              </div>
-            </li>
-            <li class="case" data-category="seo">
-              <img class="case__preview" src="/images/cases/seo-heating.webp" alt="" width="1536" height="1024" loading="lazy">
-              <p class="case__tag tag">E-commerce SEO · NDA</p>
-              <p class="case__figure"><b>+183%</b><span>заказов из поиска</span></p>
-              <div class="case__body">
-                <h2 class="h3">Магазин отопления, Днепр</h2>
-                <p class="muted">Увеличили поисковый трафик интернет-магазина отопительного оборудования и количество заказов из Google.</p>
-                <a class="case__link" href="/ru/case-seo-heating.html">Смотреть кейс →</a>
-              </div>
-            </li>
-            <li class="case" data-category="seo">
-              <img class="case__preview" src="/images/cases/local-seo.webp" alt="" width="1536" height="1024" loading="lazy">
-              <p class="case__tag tag">Локальное SEO · NDA</p>
-              <p class="case__figure"><b>+108%</b><span>запросов маршрутов</span></p>
-              <div class="case__body">
-                <h2 class="h3">Салон красоты, Киев</h2>
-                <p class="muted">Повысили видимость салона в Google Maps и увеличили количество локальных обращений.</p>
-                <a class="case__link" href="/ru/case-local-seo-salon.html">Смотреть кейс →</a>
-              </div>
-            </li>
+            {{/each}}
           </ul>
           <p class="cases__empty" role="status" hidden>В этой категории кейсы скоро появятся.</p>
           <button class="button button--secondary cases__more" type="button" hidden>Показать ещё</button>

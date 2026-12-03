@@ -16,10 +16,4 @@ export function initFloating() {
   update();
 
   top.addEventListener('click', () => window.scrollTo({ top: 0 }));
-
-  const isField = (el) => el.matches?.('input:not([type="checkbox"]), textarea, select');
-  document.addEventListener('focusin', (event) => {
-    document.documentElement.classList.toggle('field-focused', isField(event.target));
-  });
-  document.addEventListener('focusout', () => document.documentElement.classList.remove('field-focused'));
 }
