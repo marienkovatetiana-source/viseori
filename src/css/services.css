@@ -68,6 +68,7 @@
 .direction__more summary { padding-block: 8px; color: var(--text-soft); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .direction__more summary:hover { color: var(--accent); }
 .direction__more p { margin-top: 12px; font-size: var(--fs-small); }
+.direction__note, .package__note { color: var(--text-soft); font-size: var(--fs-small); }
 .direction__cta { justify-self: stretch; }
 
 .direction__rows { display: grid; gap: 8px; align-content: start; }
