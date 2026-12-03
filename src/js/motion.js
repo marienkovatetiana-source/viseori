@@ -1,4 +1,4 @@
-const GROUPS = '.ads__grid, .projects, .reviews__list, .process__list, .team__photos, .packages__grid, .cases__grid, .niches__list, .remote__list, .values__list, .mission__list, .members, .offices__list, .faq__list, .case-results ul, .case-gallery, .direction__rows';
+const GROUPS = '.ads__grid, .projects, .reviews__list, .process__list, .team__photos, .packages__grid, .cases__grid, .niches__list, .remote__list, .values__list, .mission__list, .members, .offices__list, .faq__list, .case-results ul, .direction__rows';
 const HEADINGS = 'h1, h2, h3, .eyebrow';
 const WHOLE = 'form, .marquee, .mosaic, .cluster, .service-map';
 

@@ -1,0 +1,31 @@
+<article>
+  <div class="container">
+    <header class="case-head">
+      <nav class="crumbs" aria-label="Хлебные крошки"><a href="/ru/cases.html">Кейсы</a> / <span aria-current="page">{{case.name}}</span></nav>
+      <p class="eyebrow">{{case.category}}</p>
+      <h1 class="h1">{{case.title}}</h1>
+      <p class="case-head__lead">{{case.lead}}</p>
+      <dl class="case-facts">{{#each case.facts}}<div><dt>{{label}}</dt><dd>{{value}}</dd></div>{{/each}}</dl>
+    </header>
+
+    {{#if case.hero}}
+    <img class="case-cover" src="{{case.hero.src}}" alt="{{case.hero.alt}}" width="{{case.hero.width}}" height="{{case.hero.height}}">
+    {{else}}
+    <img class="case-cover" src="{{case.cover.src}}" alt="{{case.cover.alt}}" width="{{case.cover.width}}" height="{{case.cover.height}}">
+    {{/if}}
+
+    <section class="case-results" aria-labelledby="results-title">
+      <h2 class="eyebrow" id="results-title">Результаты</h2>
+      <ul>{{#each case.results}}<li class="cap"><b>{{value}}</b><span>{{label}}</span></li>{{/each}}</ul>
+    </section>
+
+    <div class="story">
+    {{#each case.story}}<div class="story__row"><h2>{{heading}}</h2><p>{{text}}</p></div>{{/each}}
+    </div>
+
+    <a class="next-case" href="/ru/case-{{next.slug}}.html">
+      <span><small>Следующий кейс</small>{{next.title}}</span>
+      <img src="/images/icons/arrow-right-accent.svg" alt="" width="20" height="20">
+    </a>
+  </div>
+</article>

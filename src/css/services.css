@@ -107,6 +107,7 @@
 .package { position: relative; gap: 16px; transition: var(--transition); }
 .package:hover, .package:focus-within { border-color: var(--accent); }
 .package .button::after { content: ''; position: absolute; z-index: 1; inset: 0; border-radius: var(--radius-card); }
+.package__example { position: relative; z-index: 2; justify-self: start; align-self: flex-start; color: var(--accent-alt); font-size: var(--fs-small); font-weight: 600; }
 .package__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .package__price { margin-top: auto; padding-top: 8px; color: var(--text); font: 700 var(--fs-h3)/var(--lh-snug) var(--font-heading); letter-spacing: var(--ls-tight); }
 .package__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }

@@ -18,6 +18,7 @@ npm run build    # static site in dist/
 - `src/css/` — design tokens (`tokens.css`), components and page styles
 - `src/js/` — menu, form, filters, accordions, scroll animation
 - `src/seo.json` — title and description of every page
+- `src/cases.json` — content of the case pages (`src/ru/case-*.html`)
 
 ## Before publishing
 

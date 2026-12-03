@@ -4,7 +4,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, 'src');
-const seo = JSON.parse(fs.readFileSync(path.resolve(root, 'seo.json'), 'utf8'));
+const readJson = (file) => JSON.parse(fs.readFileSync(path.resolve(root, file), 'utf8'));
+const cases = readJson('cases.json');
+const seo = {
+  ...readJson('seo.json'),
+  ...Object.fromEntries(cases.map((item) => [`case-${item.slug}`, { title: item.seoTitle, description: item.description, nav: 'cases' }])),
+};
 
 const pages = (dir = root) =>
   fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -54,8 +59,11 @@ export default defineConfig({
       context(pagePath) {
         const name = path.basename(pagePath, '.html');
         const page = seo[name] || seo.index;
+        const index = cases.findIndex((item) => `case-${item.slug}` === name);
         return {
           seo: page,
+          case: cases[index],
+          next: cases[(index + 1) % cases.length],
           active: page.nav ? { [page.nav]: true } : {},
           siteUrl: SITE_URL,
           url: pageUrl(name),
