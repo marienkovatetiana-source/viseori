@@ -8,7 +8,9 @@ const readJson = (file) => JSON.parse(fs.readFileSync(path.resolve(root, file), 
 const cases = readJson('cases.json');
 const seo = {
   ...readJson('seo.json'),
-  ...Object.fromEntries(cases.map((item) => [`case-${item.slug}`, { title: item.seoTitle, description: item.description, nav: 'cases' }])),
+  ...Object.fromEntries(
+    cases.map((item) => [`case-${item.slug}`, { title: item.seoTitle, description: item.description, nav: 'cases' }]),
+  ),
 };
 
 const pages = (dir = root) =>
@@ -44,7 +46,10 @@ function sitemap() {
         .filter(([, page]) => !page.noindex)
         .map(([name]) => `  <url><loc>${pageUrl(name)}</loc></url>`)
         .join('\n');
-      fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
+      fs.writeFileSync(
+        path.join(out, 'sitemap.xml'),
+        `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
+      );
       fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
     },
   };

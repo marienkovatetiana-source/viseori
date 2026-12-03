@@ -29,7 +29,9 @@
 
 .floating__top {
   color: var(--text);
-  transition: var(--transition);
+  transition:
+    border-color var(--duration),
+    color var(--duration);
 }
 
 .floating__arrow {
@@ -47,7 +49,7 @@
 }
 
 .floating__chat {
-  transition: var(--transition);
+  transition: translate var(--duration);
 }
 
 .floating__chat:hover,

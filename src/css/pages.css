@@ -898,7 +898,7 @@
   border-left: 2px solid var(--line);
 }
 
-.toc a[aria-current='true'] {
+.toc a[aria-current='location'] {
   border-left-color: var(--accent);
   color: var(--text);
 }

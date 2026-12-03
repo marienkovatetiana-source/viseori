@@ -393,7 +393,7 @@
   color: var(--text);
   font: 600 var(--fs-title)/var(--lh-snug) var(--font-heading);
   letter-spacing: 0;
-  transition: var(--transition);
+  transition: color var(--duration);
 }
 
 .price-row__text > span {
@@ -423,7 +423,15 @@
 }
 
 @media (min-width: 1024px) {
-  .directions__head,
+  .directions__head {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
   .direction__summary {
     display: none;
   }
@@ -499,7 +507,9 @@
 .package {
   position: relative;
   gap: 16px;
-  transition: var(--transition);
+  transition:
+    border-color var(--duration),
+    scale var(--duration);
 }
 
 .package:hover,

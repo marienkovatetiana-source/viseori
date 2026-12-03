@@ -1,13 +1,17 @@
 export function initSlider() {
   document.querySelectorAll('[data-slider]').forEach((list) => {
     const dots = [...list.parentElement.querySelectorAll('.dots span')];
+    const [first, second] = list.children;
+    if (!first || !dots.length) return;
+
     const update = () => {
-      const step = list.firstElementChild.offsetWidth;
-      const atEnd = list.scrollLeft + list.clientWidth >= list.scrollWidth - 2;
-      const index = atEnd ? dots.length - 1 : Math.round(list.scrollLeft / step);
+      const step = second ? second.offsetLeft - first.offsetLeft : first.offsetWidth;
+      const atEnd = list.scrollLeft > 0 && list.scrollLeft + list.clientWidth >= list.scrollWidth - 2;
+      const index = atEnd ? dots.length - 1 : Math.round(list.scrollLeft / step) || 0;
       dots.forEach((dot, i) => dot.classList.toggle('is-active', i === index));
     };
     list.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
     update();
   });
 }
@@ -27,31 +31,44 @@ export function initCases() {
 
   const render = () => {
     const matching = cards.filter((card) => filter === 'all' || card.dataset.category === filter);
-    cards.forEach((card) => { card.hidden = true; });
-    matching.slice(0, limit).forEach((card) => { card.hidden = false; });
-    more.hidden = matching.length <= limit;
-    empty.hidden = matching.length > 0;
+    cards.forEach((card) => {
+      card.hidden = true;
+    });
+    matching.slice(0, limit).forEach((card) => {
+      card.hidden = false;
+    });
+    if (more) more.hidden = matching.length <= limit;
+    if (empty) empty.hidden = matching.length > 0;
     buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
   };
 
-  buttons.forEach((button) => button.addEventListener('click', () => {
-    filter = button.dataset.filter;
-    limit = PAGE_SIZE;
+  buttons.forEach((button) =>
+    button.addEventListener('click', () => {
+      filter = button.dataset.filter;
+      limit = PAGE_SIZE;
+      render();
+    }),
+  );
+  more?.addEventListener('click', () => {
+    limit += PAGE_SIZE;
     render();
-  }));
-  more.addEventListener('click', () => { limit += PAGE_SIZE; render(); });
+  });
   render();
 }
 
 export function initToc() {
-  const links = [...document.querySelectorAll('.toc a')];
-  if (!links.length) return;
+  const entries = [...document.querySelectorAll('.toc a')]
+    .map((link) => ({ link, section: document.getElementById(link.hash.slice(1)) }))
+    .filter(({ section }) => section);
+  if (!entries.length) return;
 
-  const sections = links.map((link) => document.querySelector(link.hash));
   const update = () => {
-    let index = sections.findLastIndex((section) => section.getBoundingClientRect().top < 160);
-    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) index = sections.length - 1;
-    links.forEach((link, i) => link.setAttribute('aria-current', String(i === Math.max(index, 0))));
+    let index = entries.findLastIndex(({ section }) => section.getBoundingClientRect().top < 160);
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) index = entries.length - 1;
+    entries.forEach(({ link }, i) => {
+      if (i === Math.max(index, 0)) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
   };
   window.addEventListener('scroll', update, { passive: true });
   update();

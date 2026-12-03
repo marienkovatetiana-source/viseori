@@ -137,7 +137,9 @@
   background: var(--surface);
   border: 1px solid transparent;
   border-radius: var(--radius-card);
-  transition: var(--transition);
+  transition:
+    border-color var(--duration),
+    scale var(--duration);
 }
 
 .project:hover,
@@ -442,7 +444,7 @@
   border: 1px solid transparent;
   border-radius: var(--radius-card);
   aspect-ratio: 144 / 167;
-  transition: var(--transition);
+  transition: border-color var(--duration);
 }
 
 .team__photos li:hover {
@@ -577,7 +579,9 @@
   display: grid;
   grid-template-rows: 0fr;
   visibility: hidden;
-  transition: grid-template-rows 0.25s ease-out, visibility 0.25s;
+  transition:
+    grid-template-rows 0.25s ease-out,
+    visibility 0.25s;
 }
 
 .faq__panel > div {

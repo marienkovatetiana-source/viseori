@@ -28,8 +28,7 @@ export function initCookie() {
   const save = (allow) => {
     try {
       localStorage.setItem(KEY, JSON.stringify({ analytics: allow, date: Date.now() }));
-    } catch {
-    }
+    } catch {}
     banner.hidden = true;
     applyConsent(allow);
   };

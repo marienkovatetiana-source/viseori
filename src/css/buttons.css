@@ -10,7 +10,12 @@
   letter-spacing: var(--ls-caps);
   text-align: center;
   cursor: pointer;
-  transition: var(--transition);
+  transition:
+    padding var(--duration),
+    background-color var(--duration),
+    border-color var(--duration),
+    color var(--duration),
+    box-shadow var(--duration);
 }
 
 .button--small {
@@ -37,7 +42,9 @@
   overflow: hidden;
   text-align: right;
   opacity: 0;
-  transition: var(--transition);
+  transition:
+    width var(--duration),
+    opacity var(--duration);
 }
 
 .button--primary:hover,
@@ -67,7 +74,9 @@
 
 .button:focus-visible {
   outline: 2px solid transparent;
-  box-shadow: 0 0 0 2px var(--bg), 0 0 0 6px var(--accent);
+  box-shadow:
+    0 0 0 2px var(--bg),
+    0 0 0 6px var(--accent);
 }
 
 .button--secondary:focus-visible {

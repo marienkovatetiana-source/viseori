@@ -20,7 +20,12 @@ export function initDirections() {
   };
 
   section.classList.add('is-tabbed');
-  tabs.forEach((tab) => tab.addEventListener('click', () => { current = tab.dataset.tab; render(); }));
+  tabs.forEach((tab) =>
+    tab.addEventListener('click', () => {
+      current = tab.dataset.tab;
+      render();
+    }),
+  );
   items.forEach((item) => {
     item.querySelector('.direction__summary button').addEventListener('click', () => {
       current = current === item.id ? null : item.id;

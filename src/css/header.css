@@ -41,7 +41,9 @@
   height: 2px;
   background: var(--text);
   border-radius: 1px;
-  transition: transform 0.2s, opacity 0.2s;
+  transition:
+    transform 0.2s,
+    opacity 0.2s;
 }
 
 .burger[aria-expanded='true'] span:nth-child(1) {
@@ -76,7 +78,9 @@
   font-weight: 600;
   letter-spacing: var(--ls-caps);
   cursor: pointer;
-  transition: var(--transition);
+  transition:
+    border-color var(--duration),
+    color var(--duration);
 }
 
 .lang__toggle::after {
@@ -85,7 +89,7 @@
   height: 14px;
   background: currentColor;
   mask: url('../images/icons/nav-chevron.svg') center / contain no-repeat;
-  transition: var(--transition);
+  transition: rotate var(--duration);
 }
 
 .lang__toggle:hover,
@@ -139,7 +143,7 @@
 }
 
 a.lang__item {
-  transition: var(--transition);
+  transition: color var(--duration);
 }
 
 a.lang__item:hover {
@@ -367,7 +371,9 @@ a.lang__item:hover {
     height: 100%;
     border-block: 2px solid transparent;
     font-size: var(--fs-small);
-    transition: var(--transition);
+    transition:
+      color var(--duration),
+      font-weight var(--duration);
   }
 
   .nav__link:hover,
@@ -398,7 +404,7 @@ a.lang__item:hover {
     height: 100%;
     background: currentColor;
     mask: url('../images/icons/nav-chevron.svg') center / 14px no-repeat;
-    transition: var(--transition);
+    transition: color var(--duration);
   }
 
   .nav__item:hover .nav__toggle,
@@ -420,7 +426,9 @@ a.lang__item:hover {
     padding-top: 8px;
     visibility: hidden;
     opacity: 0;
-    transition: opacity 0.15s, visibility 0.15s;
+    transition:
+      opacity 0.15s,
+      visibility 0.15s;
   }
 
   .nav__item.is-open .submenu {
@@ -445,7 +453,7 @@ a.lang__item:hover {
     height: 100%;
     padding: 16px;
     border-radius: var(--radius-card);
-    transition: var(--transition);
+    transition: background-color var(--duration);
   }
 
   .submenu__item:hover,

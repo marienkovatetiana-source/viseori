@@ -29,7 +29,9 @@
 
 .footer a,
 .footer button {
-  transition: var(--transition);
+  transition:
+    color var(--duration),
+    border-color var(--duration);
 }
 
 .footer li a:hover,

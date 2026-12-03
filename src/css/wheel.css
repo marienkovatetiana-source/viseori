@@ -50,7 +50,7 @@
 
 .wheel__glow2 {
   left: -1.64%;
-  top: -.2%;
+  top: -0.2%;
   width: 89.3%;
 }
 
@@ -71,27 +71,27 @@
 }
 
 .wheel__sector--amazon {
-  clip-path: polygon(50% 50%, -3.7% 19.0%, 19.0% -3.7%, 50.0% -12.0%);
+  clip-path: polygon(50% 50%, -3.7% 19%, 19% -3.7%, 50% -12%);
 }
 
 .wheel__sector--development {
-  clip-path: polygon(50% 50%, 50.0% -12.0%, 81.0% -3.7%, 103.7% 19.0%);
+  clip-path: polygon(50% 50%, 50% -12%, 81% -3.7%, 103.7% 19%);
 }
 
 .wheel__sector--meta {
-  clip-path: polygon(50% 50%, 103.7% 19.0%, 112.0% 50.0%, 103.7% 81.0%);
+  clip-path: polygon(50% 50%, 103.7% 19%, 112% 50%, 103.7% 81%);
 }
 
 .wheel__sector--smm {
-  clip-path: polygon(50% 50%, 103.7% 81.0%, 81.0% 103.7%, 50.0% 112.0%);
+  clip-path: polygon(50% 50%, 103.7% 81%, 81% 103.7%, 50% 112%);
 }
 
 .wheel__sector--seo {
-  clip-path: polygon(50% 50%, 50.0% 112.0%, 19.0% 103.7%, -3.7% 81.0%);
+  clip-path: polygon(50% 50%, 50% 112%, 19% 103.7%, -3.7% 81%);
 }
 
 .wheel__sector--google {
-  clip-path: polygon(50% 50%, -3.7% 81.0%, -12.0% 50.0%, -3.7% 19.0%);
+  clip-path: polygon(50% 50%, -3.7% 81%, -12% 50%, -3.7% 19%);
 }
 
 .wheel__shape img {
@@ -106,14 +106,14 @@
 
 .wheel__sector--amazon .wheel__shape img {
   left: 7.56%;
-  top: .14%;
+  top: 0.14%;
   width: 42.62%;
   height: 42.28%;
 }
 
 .wheel__sector--development .wheel__shape img {
   left: 49.82%;
-  top: .14%;
+  top: 0.14%;
   width: 42.62%;
   height: 42.28%;
 }
@@ -140,7 +140,7 @@
 }
 
 .wheel__sector--google .wheel__shape img {
-  left: -.81%;
+  left: -0.81%;
   top: 26.63%;
   width: 36.9%;
   height: 47.14%;
@@ -253,7 +253,9 @@
   color: var(--text);
   font: 600 max(13px, 4.04cqw)/1.2 var(--font-heading);
   text-align: center;
-  transition: var(--transition);
+  transition:
+    background-color var(--duration),
+    color var(--duration);
 }
 
 .wheel__center img {

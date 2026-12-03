@@ -30,7 +30,7 @@
   --radius-full: 999px;
 
   --shadow-overlay: 0 16px 48px rgb(0 0 0 / 0.45);
-  --transition: all 0.3s ease;
+  --duration: 0.3s;
 
   --container: 1280px;
   --gutter: 16px;

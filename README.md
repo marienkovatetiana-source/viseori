@@ -15,6 +15,8 @@ Some of the content is demo material, replaced to comply with NDA.
 npm install
 npm run dev      # http://localhost:5180/ru/
 npm run build    # static site in dist/
+npm run lint     # ESLint
+npm run format   # Prettier
 ```
 
 ## Structure

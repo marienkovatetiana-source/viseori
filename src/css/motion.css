@@ -9,7 +9,7 @@
   .project__visual,
   .case__preview,
   .team__photos img {
-    transition: var(--transition);
+    transition: scale var(--duration);
   }
 
   .project:hover .project__visual,

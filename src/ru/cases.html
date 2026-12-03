@@ -27,7 +27,7 @@
           <ul class="cases__grid" data-cases>
             {{#each cases}}
             <li class="case" data-category="{{filter}}">
-              <img class="case__preview" src="{{cover.src}}" alt="" width="{{cover.width}}" height="{{cover.height}}" loading="lazy">
+              <img class="case__preview" src="{{cover.src}}" alt="" width="{{cover.width}}" height="{{cover.height}}"{{#if @index}} loading="lazy"{{/if}}>
               <p class="case__tag tag">{{tag}}</p>
               <p class="case__figure"><b>{{figure.value}}</b><span>{{figure.label}}</span></p>
               <div class="case__body">
