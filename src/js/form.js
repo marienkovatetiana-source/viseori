@@ -59,9 +59,23 @@ function setup(form) {
     return ok;
   };
 
+  const noContact = () => phone.value.trim() === '' && email.value.trim() === '';
+  const shows = (input, message) => input.closest('.field').querySelector('.field__error').textContent === message;
+  const needs = [
+    [phone, text.needPhone, checkPhone],
+    [email, text.needEmail, checkEmail],
+  ];
+
   name.addEventListener('blur', checkName);
-  phone.addEventListener('blur', checkPhone);
-  email.addEventListener('blur', checkEmail);
+  needs.forEach(([input, message, check]) => {
+    input.addEventListener('blur', () => {
+      if (!(noContact() && shows(input, message))) check();
+    });
+    input.addEventListener('input', () => {
+      if (noContact()) return;
+      needs.filter(([other, need]) => shows(other, need)).forEach(([other]) => setError(other, ''));
+    });
+  });
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
