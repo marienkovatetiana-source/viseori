@@ -78,7 +78,8 @@
     "eyebrow": "Get in touch",
     "title": "Shall we discuss your project?",
     "text": "Tell us about your business and goal. We will get back to you during business hours and suggest next steps.",
-    "button": "Discuss your project on Telegram"
+    "button": "Contact us",
+    "telegram": "Discuss your project on Telegram"
   },
   "wheel": {
     "amazonSub": "Launch and sales",
@@ -95,5 +96,49 @@
     "title": "Page not found",
     "text": "The link may be outdated or the address may have a typo. Go back to the home page or pick a section.",
     "button": "Back to home"
+  },
+  "form": {
+    "title": "Send a request",
+    "text": "We will get back to you during business hours. The consultation is free.",
+    "name": "Name",
+    "namePlaceholder": "How should we address you",
+    "hint": "Leave a phone number or an email, whichever suits you",
+    "phone": "Phone",
+    "email": "Email",
+    "service": "Service you need",
+    "choose": "Choose a service",
+    "message": "Message",
+    "messagePlaceholder": "Briefly describe your task",
+    "submit": "Send request",
+    "consent": "By clicking the button, you agree to the",
+    "policy": "Privacy Policy",
+    "errorName": "Tell us how to address you",
+    "errorPhone": "Check the phone number",
+    "errorEmail": "Enter a full email address, for example john@company.com",
+    "needPhone": "Enter a phone number or an email",
+    "needEmail": "Enter an email or a phone number",
+    "services": {
+      "strategy": "Digital strategy",
+      "development": "Web development",
+      "seo": "SEO",
+      "google": "Google Ads",
+      "meta": "Meta Ads",
+      "smm": "SMM",
+      "amazon": "Amazon marketing"
+    },
+    "packages": {
+      "start": {
+        "name": "Start package",
+        "prefill": "I am interested in the Start package. I need a landing page and an ad launch. I will share details on a call."
+      },
+      "business": {
+        "name": "Business package",
+        "prefill": "I am interested in the Business package. I need a company website and an SEO kickoff. I will share details on a call."
+      },
+      "pro": {
+        "name": "Pro package",
+        "prefill": "I am interested in the Pro package. I need an online store with ads. I will share details on a call."
+      }
+    }
   }
 }

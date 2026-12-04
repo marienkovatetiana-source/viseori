@@ -1,0 +1,55 @@
+<form class="card lead__form" id="request" action="{{base}}/thank-you.html" method="post" novalidate data-lead-form
+  data-error-name="{{t.form.errorName}}" data-error-phone="{{t.form.errorPhone}}" data-error-email="{{t.form.errorEmail}}"
+  data-need-phone="{{t.form.needPhone}}" data-need-email="{{t.form.needEmail}}">
+  <div>
+    <h3 class="h3">{{t.form.title}}</h3>
+    <p>{{t.form.text}}</p>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-name">{{t.form.name}} <span class="field__required">*</span></label>
+    <input class="field__control" id="lead-name" name="name" type="text" autocomplete="name" placeholder="{{t.form.namePlaceholder}}" aria-required="true" aria-describedby="lead-name-error">
+    <p class="field__error" id="lead-name-error"></p>
+  </div>
+
+  <p class="lead__hint" id="lead-contact-hint">{{t.form.hint}} <span class="field__required">*</span></p>
+
+  <div class="field">
+    <label class="field__label" for="lead-phone">{{t.form.phone}}</label>
+    <input class="field__control" id="lead-phone" name="phone" type="tel" autocomplete="tel" data-phone aria-describedby="lead-contact-hint lead-phone-error">
+    <p class="field__error" id="lead-phone-error"></p>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-email">{{t.form.email}}</label>
+    <input class="field__control" id="lead-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" aria-describedby="lead-contact-hint lead-email-error">
+    <p class="field__error" id="lead-email-error"></p>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-service">{{t.form.service}}</label>
+    <select class="field__control" id="lead-service" name="service">
+      <option value="">{{t.form.choose}}</option>
+      <option value="strategy">{{t.form.services.strategy}}</option>
+      <option value="development">{{t.form.services.development}}</option>
+      <option value="seo">{{t.form.services.seo}}</option>
+      <option value="google">{{t.form.services.google}}</option>
+      <option value="meta">{{t.form.services.meta}}</option>
+      <option value="smm">{{t.form.services.smm}}</option>
+      <option value="amazon">{{t.form.services.amazon}}</option>
+      <option value="start" data-prefill="{{t.form.packages.start.prefill}}">{{t.form.packages.start.name}}</option>
+      <option value="business" data-prefill="{{t.form.packages.business.prefill}}">{{t.form.packages.business.name}}</option>
+      <option value="pro" data-prefill="{{t.form.packages.pro.prefill}}">{{t.form.packages.pro.name}}</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label class="field__label" for="lead-message">{{t.form.message}}</label>
+    <textarea class="field__control" id="lead-message" name="message" placeholder="{{t.form.messagePlaceholder}}"></textarea>
+  </div>
+
+  <div class="lead__actions">
+    <button class="button button--primary" type="submit">{{t.form.submit}}</button>
+    <p>{{t.form.consent}} <a href="{{base}}/privacy.html">{{t.form.policy}}</a></p>
+  </div>
+</form>

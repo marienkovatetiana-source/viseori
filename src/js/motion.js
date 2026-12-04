@@ -1,7 +1,7 @@
 const GROUPS =
   '.ads__grid, .projects, .reviews__list, .process__list, .team__photos, .packages__grid, .cases__grid, .niches__list, .remote__list, .values__list, .mission__list, .members, .offices__list, .faq__list, .case-results ul, .direction__rows';
 const HEADINGS = 'h1, h2, h3, .eyebrow';
-const WHOLE = '.marquee, .crew, .cluster, .service-map';
+const WHOLE = 'form, .marquee, .crew, .cluster, .service-map';
 
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const items = [];
@@ -15,7 +15,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   };
   document
     .querySelectorAll(
-      'main section:not(.hero, .status) .container:not(.doc__grid), main.case-page article > .container',
+      'main section:not(.hero, .status, .contacts-hero, .lead--form) .container:not(.doc__grid), main.case-page article > .container',
     )
     .forEach((container) => {
       if (container.matches(GROUPS)) collect(container);

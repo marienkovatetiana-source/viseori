@@ -13,7 +13,7 @@
   },
   "contacts": {
     "title": "Contact VISEORI: Websites, SEO and Ads",
-    "description": "Message us on Telegram and tell us about your business and goal. We reply during business hours. Free consultation, NDA on request."
+    "description": "Send a request and tell us about your business and goal. We reply during business hours. Free consultation, NDA on request."
   },
   "service-area": {
     "title": "SEO and Web Development: Ukraine and Europe — VISEORI",
@@ -22,6 +22,10 @@
   "cases": {
     "title": "VISEORI Case Studies: Websites, SEO, Ads and Amazon",
     "description": "VISEORI case studies: web development, SEO, Google and Meta Ads, Amazon marketing. Client names are hidden under NDA."
+  },
+  "thank-you": {
+    "title": "Request Sent — VISEORI",
+    "description": "Form submission confirmation."
   },
   "404": {
     "title": "Page Not Found — VISEORI",

@@ -2,10 +2,17 @@
   padding-block: 48px var(--section-space);
 }
 
+.contacts-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+}
+
 .contacts__intro {
   display: grid;
   gap: 24px;
   justify-items: start;
+  align-content: start;
 }
 
 .contacts .eyebrow {
@@ -15,10 +22,6 @@
 .contacts__lead {
   max-width: 640px;
   font-size: var(--fs-title);
-}
-
-.contacts__button {
-  justify-self: stretch;
 }
 
 .contacts__badges {
@@ -68,10 +71,6 @@
 }
 
 @media (min-width: 768px) {
-  .contacts__button {
-    justify-self: start;
-  }
-
   .offices__list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
@@ -85,5 +84,23 @@
 @media (min-width: 1024px) {
   .contacts-hero {
     padding-top: 96px;
+  }
+}
+
+.field__control.is-prefilled {
+  border-color: var(--accent);
+}
+
+@media (min-width: 1024px) {
+  .contacts-hero__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+@media (min-width: 1280px) {
+  .contacts-hero__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 620px);
+    column-gap: 64px;
   }
 }

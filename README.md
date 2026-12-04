@@ -25,10 +25,10 @@ npm run format   # Prettier
 ## Structure
 
 - `src/en/`, `src/ru/` — pages; `src/404.html` — default error page
-- `src/partials/` — shared blocks: head, header, footer, contact block, cookie banner
+- `src/partials/` — shared blocks: head, header, footer, contact block, request form, cookie banner
 - `src/i18n/` — texts of the shared blocks for each language
 - `src/css/` — design tokens (`tokens.css`), components and page styles
-- `src/js/` — menu, filters, accordions, scroll animation
+- `src/js/` — menu, form validation, filters, accordions, scroll animation
 - `src/seo.json`, `src/seo.en.json` — title and description of every page
 - `src/cases.json` — case cards and case pages (`case-*.html`); `src/cases.en.json` — their English texts
 
@@ -37,4 +37,5 @@ npm run format   # Prettier
 - when the site moves to another domain, set it for canonical links and the sitemap:
   `SITE_URL=https://… npm run build`
 - to turn analytics on, copy `.env.example` to `.env` and fill in `VITE_GTM_ID`
+- the request form is a demo: it validates the fields and opens the thank-you page, but sends nothing
 - Telegram buttons are placeholders (`href="#"`)
