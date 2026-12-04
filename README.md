@@ -38,4 +38,4 @@ npm run format   # Prettier
   `SITE_URL=https://… npm run build`
 - to turn analytics on, copy `.env.example` to `.env` and fill in `VITE_GTM_ID`
 - the request form is a demo: it validates the fields and opens the thank-you page, but sends nothing
-- Telegram buttons are placeholders (`href="#"`)
+- Telegram links open telegram.org; point them to the business account or bot
